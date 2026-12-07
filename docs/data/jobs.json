@@ -1,5 +1,455 @@
 [
  {
+  "id": "2bd8bb58d85ba1dc",
+  "ids": [
+   "2bd8bb58d85ba1dc"
+  ],
+  "fuzzy": "charge middle office h f|adecco|paris",
+  "title": "Chargé Middle Office H/F",
+  "company": "ADECCO",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297392?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297392?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "1 900 – 2 167 €",
+  "snippet": "Votre mission Nous recherchons pour l'un de nos clients, un acteur majeur dans le secteur bancaire, un Chargé Middle Office H/F pour une mission d'intérim de 6 mois, renouvelable. Au sein d'un service dédié aux régularisations bancaires (type MPIVGM), le Chargé Middle Office H/F assure le traitement administratif des dossiers clients et contribue à la fiabilisation des données, dans le respect des",
+  "initial": false
+ },
+ {
+  "id": "fe1a1c688275c8da",
+  "ids": [
+   "fe1a1c688275c8da"
+  ],
+  "fuzzy": "charge de relation bancaire middle office professionnels h f|start people|paris",
+  "title": "Chargé de Relation Bancaire Middle Office Professionnels H/F",
+  "company": "Start People",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297403?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297403?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "12 – 12 €",
+  "snippet": "Chargé de relation bancaire middle office professionnels (H/F) Description du poste Start People recrute deux chargés de relation bancaire middle office professionnels (H/F), sous l'intitulé « Chargé de Relation Bancaire MO PRO (H/F) », pour un client du secteur bancaire. Au sein du service Middle Office dédié à la clientèle professionnelle, vous traitez et suivez les opérations liées à la gestion",
+  "initial": false
+ },
+ {
+  "id": "c941b67b243f0aef",
+  "ids": [
+   "c941b67b243f0aef"
+  ],
+  "fuzzy": "gestionnaire middle office corporate cib h f|hays|paris",
+  "title": "Gestionnaire Middle Office Corporate Cib H/F",
+  "company": "Hays",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297351?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297351?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "50 000 – 55 000 €",
+  "snippet": "Vos missions : * Réaliser les contrôles quotidiens et assurer la gestion des incidents. * Participer à différents projets visant à mettre en place de nouveaux processus liés à la fonction Opérations. * Gérer l'intégration des nouveaux clients ainsi que les procédures KYC, en coordination avec les autres départements de la banque. * Assurer un support administratif pour la validation des pouvoirs d",
+  "initial": false
+ },
+ {
+  "id": "3f13168bc16a2ea9",
+  "ids": [
+   "3f13168bc16a2ea9"
+  ],
+  "fuzzy": "gestionnaire middle office bancaire h f|talents banque assurance|paris",
+  "title": "Gestionnaire Middle Office Bancaire H/F",
+  "company": "Talents Banque & Assurance",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297349?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297349?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 €",
+  "snippet": "Gestionnaire Middle Office Bancaire - Crédits & Successions (H/F) CDI - Paris - 40 à 50 K€ brut annuel Dans le cadre d'un recrutement pour l'un de mes clients, je recherche un(e) Gestionnaire Middle Office Bancaire (H/F) pour intégrer un établissement bancaire privé. Vous intervenez sur un poste polyvalent, avec deux volets principaux : la gestion des engagements de crédit et le traitement des dos",
+  "initial": false
+ },
+ {
+  "id": "196d31cd0bcfe7c0",
+  "ids": [
+   "196d31cd0bcfe7c0"
+  ],
+  "fuzzy": "gestionnaire middle office h f|hays|paris",
+  "title": "Gestionnaire Middle Office H/F",
+  "company": "Hays",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297322?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297322?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "45 000 – 50 000 €",
+  "snippet": "Vous prenez en charge la gestion et le suivi des opérations de souscription, tout en veillant à leur conformité et à la qualité de la relation avec les clients et partenaires. Vos principales responsabilités : - Gérer les souscriptions, retraits et mutations de parts ; - Effectuer les contrôles réglementaires KYC / LCB-FT et vérifier les pièces justificatives ; - Contrôler la bonne exécution des o",
+  "initial": false
+ },
+ {
+  "id": "7211f12c8652f11d",
+  "ids": [
+   "7211f12c8652f11d"
+  ],
+  "fuzzy": "charge middle office h f|pact go|paris",
+  "title": "Chargé Middle Office H/F",
+  "company": "Pact&Go",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297382?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297382?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "35 000 – 55 000 €",
+  "snippet": "Nous recherchons un(e) Chargée de Middle Office (F/H) pour une entreprise réputée, à taille humaine, en forte croissance, spécialisée dans la rénovation de bâtiment ancien en coeur de ville. Le Middle Office occupe une place centrale au sein d'une équipe commerciale. Vous assurez l'interface avec le Front Office (chargé de la relation avec les partenaires et de la conduite des ventes) et le suivi ",
+  "initial": false
+ },
+ {
+  "id": "f8dc27432b6700f3",
+  "ids": [
+   "f8dc27432b6700f3"
+  ],
+  "fuzzy": "gestionnaire middle office bancaire credits successions h f|sinclair ressources|paris",
+  "title": "Gestionnaire Middle Office Bancaire - Crédits & Successions H/F",
+  "company": "SINCLAIR RESSOURCES",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297338?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:26Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297338?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 €",
+  "snippet": "Rattaché(e) aux équipes opérationnelles, vous intervenez sur deux grands volets d'activité : 1. Le suivi des opérations de financement Assurer le suivi administratif des concours bancaires accordés aux clients. Participer à leur mise en oeuvre et au suivi des mouvements financiers associés. Prendre en charge les demandes de remboursement et les ajustements en cours de vie des financements. Veiller",
+  "initial": false
+ },
+ {
+  "id": "bee9c354fd8fa655",
+  "ids": [
+   "bee9c354fd8fa655"
+  ],
+  "fuzzy": "middle office nav control h f|robert walters|paris",
+  "title": "Middle Office Nav Control H/F",
+  "company": "Robert Walters",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297302?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:25Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297302?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "50 000 – 55 000 €",
+  "snippet": "Rejoignez le middle office d'une société de gestion d'actifs de premier plan, filiale d'un grand groupe français d'assurance mutualiste. Au coeur du dispositif de contrôle, vous pré-contrôlez les valeurs liquidatives, assurez les rapprochements titres et espèces et traitez les opérations sur titres, en lien étroit avec la Gestion, les Opérations, les dépositaires et les valorisateurs. Rattaché(e) ",
+  "initial": false
+ },
+ {
+  "id": "6a6395ac202850b3",
+  "ids": [
+   "6a6395ac202850b3"
+  ],
+  "fuzzy": "gestionnaire middle office titrisation h f|michael page|saint",
+  "title": "Gestionnaire Middle Office Titrisation H/F",
+  "company": "Michael Page",
+  "location": "Saint-Ouen-sur-Seine, Paris",
+  "url": "https://www.adzuna.fr/details/5993297232?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:25Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297232?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 45 000 €",
+  "snippet": "En tant que Gestionnaire Titrisation H/F, vous assurez le suivi opérationnel des transactions de titrisation, la production des reportings et la coordination avec les différentes parties prenantes internes et externes. Vous contribuez également à l'amélioration continue des processus et outils de gestion. * Produire les reportings périodiques des opérations sous gestion et réaliser les contrôles q",
+  "initial": false
+ },
+ {
+  "id": "569607ded68c3401",
+  "ids": [
+   "569607ded68c3401"
+  ],
+  "fuzzy": "gestionnaire middle office h f|trouve moi un job|paris",
+  "title": "Gestionnaire Middle Office H/F",
+  "company": "Trouve Moi Un Job",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297295?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:25Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297295?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 45 000 €",
+  "snippet": "Trouve Moi un Job recherche un(e) Gestionnaire Middle-Office Sénior (H/F) en CDI à Paris (8ème arrondissement). - L'entreprise : société historique spécialisée en Gestion de Patrimoine / Privée / de Fortune présente sur le territoire depuis plus de 35 ans. Avec plus de 500 collaborateurs(trices), l'entreprise est devenue une marque référente dans les domaines de la Gestion Privée, de la Gestion de",
+  "initial": false
+ },
+ {
+  "id": "cc53384c26c9065a",
+  "ids": [
+   "cc53384c26c9065a"
+  ],
+  "fuzzy": "assistant middle office gestion privee paris h f|fab|paris",
+  "title": "Assistant Middle-Office Gestion Privée Paris H/F",
+  "company": "FAB GROUP",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5993297305?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T12:48:25Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5993297305?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "30 000 – 35 000 €",
+  "snippet": "Vos missions seront: -D'établir la préparation et le suivi des dossiers de placements financiers et immobiliers. -D'entretenir les relations avec les partenaires (compagnies d'assurance, banques, sociétés de gestion) -La tenue réglementaire des dossiers clients dans le respect des procédures internes. -La mise à disposition des Services bancaires Quotidiens à la clientèle Gestion Privée (gestion e",
+  "initial": false
+ },
+ {
+  "id": "7a7617f51a8834e7",
+  "ids": [
+   "7a7617f51a8834e7"
+  ],
+  "fuzzy": "brand performance finance analyst|bacardi martini|london",
+  "title": "BRAND PERFORMANCE FINANCE ANALYST",
+  "company": "Bacardi-Martini",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5993266755?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T10:56:58Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5993266755?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "41 454 – 41 454 £",
+  "snippet": "Job Description : Posted 27-May Job type Full time Country United Kingdom Location London - Shoreditch Lead recruiter Katsiaryna Brashko Function All Finance Reporting Line Finance Manager - GTR Europe & Global Brand Performance On-site/Remote On-site Level of experience Individual Contributor/Support (Non - Managers) Contract type Permanent YOUR OPPORTUNITY Your Opportunity As a Brand Performance",
+  "initial": false
+ },
+ {
+  "id": "d46542b7d1e48cac",
+  "ids": [
+   "d46542b7d1e48cac"
+  ],
+  "fuzzy": "financial analyst fp a|cirque du soleil entertainment|new",
+  "title": "Financial Analyst - FP & A",
+  "company": "Cirque du Soleil Entertainment Group",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5992421179?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-06T08:39:17Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5992421179?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "85 000 – 100 000 $",
+  "snippet": "FP&A Analyst Finance and Accounting About Us We were born from an eclectic troop of performers. Come live the experience of being yourself every day to create the extraordinary. Our Mission Since 1984, Cirque du Soleil Entertainment Group has been focusing on ever more creative and magical work in order to constantly push the limits of the imagination and surprise spectators! Innovation and creati",
+  "initial": false
+ },
+ {
+  "id": "56be58d8ce98ba10",
+  "ids": [
+   "56be58d8ce98ba10"
+  ],
+  "fuzzy": "securities kyc onboarding associate avp|mitsubishi ufj financial|new",
+  "title": "Securities KYC Onboarding Associate - AVP",
+  "company": "Mitsubishi UFJ Financial Group",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5991977637?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-06T00:42:24Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5991977637?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "92 000 – 118 000 $",
+  "snippet": "Do you want your voice heard and your actions to count? Discover your opportunity with Mitsubishi UFJ Financial Group (MUFG), one of the world’s leading financial groups. Across the globe, we’re 150,000 colleagues, striving to make a difference for every client, organization, and community we serve. We stand for our values, building long-term relationships, serving society, and fostering shared an",
+  "initial": false
+ },
+ {
+  "id": "6adb9840197cf1f4",
+  "ids": [
+   "6adb9840197cf1f4"
+  ],
+  "fuzzy": "m a broker|fey day|singapore",
+  "title": "M&A Broker",
+  "company": "Fey Day",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5993049433?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-07T15:45:37Z",
+  "first_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-07T15:52:00Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5993049433?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "600 – 1 800 S$",
+  "snippet": "Fey Day is a young M&A firm that specialise in buying and selling of SMEs in Asia since July 2024. We are industry agnostic and provide expert advisory services to business owners. We are committed to delivering exceptional results for our clients through our deep market knowledge, strategic approach, and personalized service. We are seeking a highly motivatedM&A Advisorto join our team in Singapo",
+  "initial": false
+ },
+ {
   "id": "ee385849907e0036",
   "ids": [
    "ee385849907e0036"
@@ -11,7 +461,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992668917?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T20:17:51Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +491,7 @@
   "url": "https://www.adzuna.com/details/5992544158?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T11:05:34Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -101,7 +551,7 @@
   "url": "https://www.adzuna.sg/details/5992589171?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T01:22:13Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -131,7 +581,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992204945?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T10:15:34Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +611,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992230509?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T10:22:18Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -251,7 +701,7 @@
   "url": "https://www.adzuna.de/details/5991409822?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T18:52:36Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -281,7 +731,7 @@
   "url": "https://www.adzuna.sg/details/5991992633?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:55:15Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -311,7 +761,7 @@
   "url": "https://www.adzuna.sg/details/5991982806?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:49:09Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -341,7 +791,7 @@
   "url": "https://www.adzuna.sg/details/5991982128?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:47:39Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -371,7 +821,7 @@
   "url": "https://www.adzuna.sg/details/5991978377?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:44:44Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -401,7 +851,7 @@
   "url": "https://www.adzuna.sg/details/5990592242?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:44:40Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -431,7 +881,7 @@
   "url": "https://www.adzuna.sg/details/5990592226?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:44:39Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -491,7 +941,7 @@
   "url": "https://www.adzuna.de/details/5991355221?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T18:14:09Z",
   "first_seen": "2026-12-05T21:57:51Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -521,7 +971,7 @@
   "url": "https://www.adzuna.fr/details/5990734050?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T08:23:06Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -551,7 +1001,7 @@
   "url": "https://www.adzuna.fr/details/5990458757?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T05:17:44Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -581,7 +1031,7 @@
   "url": "https://www.adzuna.fr/details/5990458353?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T05:17:42Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -611,7 +1061,7 @@
   "url": "https://www.adzuna.fr/details/5990368280?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T04:34:23Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -641,7 +1091,7 @@
   "url": "https://www.adzuna.fr/details/5990354364?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T04:21:26Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -671,7 +1121,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5990439514?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T04:03:51Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -701,7 +1151,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5990938851?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T10:20:23Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -731,7 +1181,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5990951735?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T10:27:28Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -761,7 +1211,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989417426?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T10:20:28Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -791,7 +1241,7 @@
   "url": "https://www.adzuna.ch/details/5990430623?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T04:55:36Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -821,7 +1271,7 @@
   "url": "https://www.adzuna.sg/details/5990591408?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:43:19Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -852,7 +1302,7 @@
   "url": "https://www.adzuna.sg/details/5990594510?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:48:34Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -882,7 +1332,7 @@
   "url": "https://www.adzuna.sg/details/5989080394?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:49:51Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -912,7 +1362,7 @@
   "url": "https://www.adzuna.sg/details/5990588311?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:41:01Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -942,7 +1392,7 @@
   "url": "https://www.adzuna.sg/details/5990594833?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:48:53Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -972,7 +1422,7 @@
   "url": "https://www.adzuna.sg/details/5990592539?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-05T13:44:46Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1002,7 +1452,7 @@
   "url": "https://www.adzuna.sg/land/ad/5990027124?se=XsW0ZbDw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=d0504545&v=22BE1076F6151354B451DAFF1C0DD50EE23859C1",
   "published": "2026-12-05T06:46:32Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1032,7 +1482,7 @@
   "url": "https://www.adzuna.sg/details/5989081663?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:55:04Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1062,7 +1512,7 @@
   "url": "https://www.adzuna.sg/details/5989078333?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:44:28Z",
   "first_seen": "2026-12-05T13:33:06Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1092,7 +1542,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989765110?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T16:04:14Z",
   "first_seen": "2026-12-04T22:39:31Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1122,7 +1572,7 @@
   "url": "https://www.adzuna.fr/details/5989224391?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T08:13:38Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1152,7 +1602,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989416105?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T10:18:51Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1183,7 +1633,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989412304?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T10:13:16Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1213,7 +1663,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989416684?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T10:19:37Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1243,7 +1693,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5989398764?se=elrvrvTv8RGd66TepZIIPg&utm_medium=api&utm_source=d0504545&v=7E3FC958B3C041DC4FB4D444A6332FEE20C3C0AB",
   "published": "2026-12-04T10:05:40Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1273,7 +1723,7 @@
   "url": "https://www.adzuna.com/details/5989353143?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T03:56:48Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1303,7 +1753,7 @@
   "url": "https://www.adzuna.com/details/5989203536?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T02:05:09Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1334,7 +1784,7 @@
   "url": "https://www.adzuna.sg/details/5989080662?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:51:22Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1364,7 +1814,7 @@
   "url": "https://www.adzuna.sg/details/5989082889?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:56:18Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1424,7 +1874,7 @@
   "url": "https://www.adzuna.sg/details/5989079202?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:46:43Z",
   "first_seen": "2026-12-04T15:09:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1454,7 +1904,7 @@
   "url": "https://www.adzuna.fr/details/5989029072?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T05:17:47Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1484,7 +1934,7 @@
   "url": "https://www.adzuna.fr/details/5989000518?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T04:53:46Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1696,7 +2146,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5987627741?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-03T10:15:06Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1786,7 +2236,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5989007427?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T04:02:57Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1906,7 +2356,7 @@
   "url": "https://www.adzuna.ch/details/5989000705?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T04:54:33Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1966,7 +2416,7 @@
   "url": "https://www.adzuna.sg/details/5989076656?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:38:43Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2116,7 +2566,7 @@
   "url": "https://www.adzuna.sg/details/5989080398?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:49:52Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2176,7 +2626,7 @@
   "url": "https://www.adzuna.sg/details/5989081787?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-04T13:55:09Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2386,7 +2836,7 @@
   "url": "https://www.adzuna.sg/land/ad/5988258848?se=ONjlvanv8RG1Id7tNleVaA&utm_medium=api&utm_source=d0504545&v=803B948C2861054BE49D93582D276B7300401090",
   "published": "2026-12-04T00:36:35Z",
   "first_seen": "2026-12-04T06:12:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3261,7 +3711,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5985419456?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-01T23:23:40Z",
   "first_seen": "2026-12-02T04:47:16Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4767,7 +5217,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5981108681?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T21:04:14Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4799,7 +5249,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5980858193?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T15:00:38Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5071,7 +5521,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790627?se=MBMFKO7p8RG_-5ugYQfc3w&utm_medium=api&utm_source=d0504545&v=A3F78304F724E492B750D961CB59552FD5515400",
   "published": "2026-11-26T14:56:55Z",
   "first_seen": "2026-11-26T23:07:54Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6538,7 +6988,8 @@
   "id": "7ea6ea4f12aba0e5",
   "ids": [
    "7ea6ea4f12aba0e5",
-   "4f042fc043b635e9"
+   "4f042fc043b635e9",
+   "60f1de8302dcecb9"
   ],
   "fuzzy": "credit analyst front office|adecco|london",
   "title": "Credit Analyst - Front Office",
@@ -6547,7 +6998,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5977566092?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-24T21:00:13Z",
   "first_seen": "2026-11-24T23:58:26Z",
-  "last_seen": "2026-12-05T21:57:51Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7854,7 +8305,7 @@
   "url": "https://www.adzuna.fr/details/5972361992?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T04:47:20Z",
   "first_seen": "2026-11-20T13:18:28Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -14544,7 +14995,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5954681380?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T20:46:26Z",
   "first_seen": "2026-11-06T12:17:55Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20504,7 +20955,8 @@
  {
   "id": "7047d0578e29b63d",
   "ids": [
-   "7047d0578e29b63d"
+   "7047d0578e29b63d",
+   "0a8d0aa3db347162"
   ],
   "fuzzy": "gestionnaire middle office private equity h f|bureau des talents|paris",
   "title": "Gestionnaire Middle-Office Private Equity H/F",
@@ -20513,7 +20965,7 @@
   "url": "https://www.adzuna.fr/details/5944011226?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T03:40:27Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-10-28T17:13:48Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20596,7 +21048,8 @@
  {
   "id": "04b1f2c7ac5719aa",
   "ids": [
-   "04b1f2c7ac5719aa"
+   "04b1f2c7ac5719aa",
+   "ffcb50b4f2079f97"
   ],
   "fuzzy": "gestionnaire middle office comptable societe de gestion en forte croissance h f|cpa partner|paris",
   "title": "Gestionnaire Middle Office - Comptable - Société de Gestion en Forte Croissance H/F",
@@ -20605,7 +21058,7 @@
   "url": "https://www.adzuna.fr/details/5944011193?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T03:40:27Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-10-28T17:13:48Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20808,7 +21261,8 @@
  {
   "id": "d193a66a8c23a03f",
   "ids": [
-   "d193a66a8c23a03f"
+   "d193a66a8c23a03f",
+   "66f5aab0904fa14d"
   ],
   "fuzzy": "middle office tenue de positions h f|michael page|paris",
   "title": "Middle Office - Tenue de Positions H/F",
@@ -20817,7 +21271,7 @@
   "url": "https://www.adzuna.fr/details/5944011076?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T03:40:26Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-10-28T17:13:48Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20838,7 +21292,8 @@
  {
   "id": "0ef16b8e3a6b9dcb",
   "ids": [
-   "0ef16b8e3a6b9dcb"
+   "0ef16b8e3a6b9dcb",
+   "ea8ac01f3cf5d1b4"
   ],
   "fuzzy": "gestionnaire middle office financier h f|rhapsodie gestion|paris",
   "title": "Gestionnaire Middle Office Financier H/F",
@@ -20847,7 +21302,7 @@
   "url": "https://www.adzuna.fr/details/5944011127?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T03:40:26Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-10-28T17:13:48Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -23792,7 +24247,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5939391014?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-23T16:32:31Z",
   "first_seen": "2026-10-23T19:22:29Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -24580,7 +25035,7 @@
   "url": "https://www.adzuna.sg/details/5937617770?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-22T16:43:15Z",
   "first_seen": "2026-10-23T09:27:43Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
@@ -24671,7 +25126,7 @@
   "url": "https://www.adzuna.fr/details/5938543504?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-23T03:34:16Z",
   "first_seen": "2026-10-23T09:27:42Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-07T15:52:00Z",
   "sources": [
    {
     "source": "adzuna",
