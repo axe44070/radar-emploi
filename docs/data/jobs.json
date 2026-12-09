@@ -1,5 +1,457 @@
 [
  {
+  "id": "180b1beaf85e78ae",
+  "ids": [
+   "180b1beaf85e78ae"
+  ],
+  "fuzzy": "behive nos offres d emploi gestionnaire middle office f h|behive|paris",
+  "title": "BEHIVE - Nos offres d’emploi || Gestionnaire Middle Office F/H",
+  "company": "Behive",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5996264395?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T17:53:53Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5996264395?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "BEHIVE est un cabinet de conseil en recrutement, par approche directe, positionné sur les métiers de la Banque, de l’Assurance, de la Finance, de l'AEC et de l'IT. Dans le cadre de son développement, notre client recherche un(e) Middle Officer. Au cœur de l’activité opérationnelle de la société de gestion, vous travaillerez en étroite collaboration avec les différentes équipes internes. Vos princi",
+  "initial": false
+ },
+ {
+  "id": "4ac7ae8380bc2636",
+  "ids": [
+   "4ac7ae8380bc2636"
+  ],
+  "fuzzy": "fp a analyst|itv|london",
+  "title": "FP&A Analyst",
+  "company": "ITV",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5995848212?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T10:30:55Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5995848212?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "54 152 – 54 152 £",
+  "snippet": "Description Workplace: White City, London Hybrid The team The Global Partnerships (GP) Finance team sits at the commercial heart of ITV Studios, driving financial insight, forecasting precision, and commercial decision support across our global distribution business. Operating in a dynamic, fast-paced international environment, our FP&A team partners closely with Finance Business Partners, Sales, ",
+  "initial": false
+ },
+ {
+  "id": "cbda7196c2063fba",
+  "ids": [
+   "cbda7196c2063fba"
+  ],
+  "fuzzy": "finance analyst|heathrow airport|london",
+  "title": "Finance Analyst",
+  "company": "Heathrow Airport",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5994429847?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-08T10:30:14Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5994429847?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "59 088 – 59 088 £",
+  "snippet": "Description As a Finance Analyst, you’ll support the development of short- and medium-term financial plans that guide operational and strategic decisions across the airport. Working closely with finance partners, operational teams, and senior leaders, you’ll help ensure Heathrow’s resources are allocated effectively to deliver exceptional passenger experiences and sustainable growth. You’ll be par",
+  "initial": false
+ },
+ {
+  "id": "ba6378a6cd7fc752",
+  "ids": [
+   "ba6378a6cd7fc752"
+  ],
+  "fuzzy": "fixed income division associate egb trader london|morgan stanley|london",
+  "title": "Fixed Income Division - Associate, EGB Trader (London)",
+  "company": "Morgan Stanley",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5995830012?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T10:23:37Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5995830012?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "56 094 – 56 094 £",
+  "snippet": "FID – EGB Trader – Associate About Morgan Stanley Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. As a market leader, the talent and passion of our people is critical to our success. Together, we share a common set of values rooted in integrity, excellence, and strong team eth",
+  "initial": false
+ },
+ {
+  "id": "b69d93649b905738",
+  "ids": [
+   "b69d93649b905738"
+  ],
+  "fuzzy": "placement broker|ckb recruitment|orpington",
+  "title": "Placement Broker",
+  "company": "CKB Recruitment Ltd",
+  "location": "Orpington, London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230661?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=8ADB48E6910AC187585CACE7AEB44BE21D456F78",
+  "published": "2026-12-09T16:06:59Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230661?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=8ADB48E6910AC187585CACE7AEB44BE21D456F78"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "28 000 – 35 000 £",
+  "snippet": "Placement Broker Hybrid / Remote Working Available £28-35k Benefits. Are you a talented insurance broker or account handler who loves finding solutions, securing deals, and delivering outstanding service? This is a fantastic opportunity to join a growing and highly respected insurance network in a pivotal Placement Broker role, supporting a nationwide panel of brokers with both Commercial and Pers",
+  "initial": false
+ },
+ {
+  "id": "ec9be109c6ab51be",
+  "ids": [
+   "ec9be109c6ab51be"
+  ],
+  "fuzzy": "2nd charge mortgage broker|clear legal financial recruitment|farringdon",
+  "title": "2nd Charge Mortgage Broker",
+  "company": "Clear Legal & Financial Recruitment",
+  "location": "Farringdon, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230516?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=BBE185D452EDACCD7CF6F36A388061308B76A474",
+  "published": "2026-12-09T16:06:29Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230516?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=BBE185D452EDACCD7CF6F36A388061308B76A474"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "30 000 – 65 000 £",
+  "snippet": "Our client is expanding its specialist lending division and is looking for experienced Brokers who want to work on Second Charge and Secured Loan transactions for homeowners and investors alike Unlike most brokerages, they don't depend on introducers. Their in-house lead generation team consistently delivers qualified, inbound enquiries from homeowners looking to raise capital – meaning you'll spe",
+  "initial": false
+ },
+ {
+  "id": "0f56d2506cda1704",
+  "ids": [
+   "0f56d2506cda1704"
+  ],
+  "fuzzy": "account handler broker|massenhove recruitment|south",
+  "title": "Account Handler / Broker",
+  "company": "Massenhove Recruitment Ltd",
+  "location": "South East London, London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996224461?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=04D9A5C7C9E26102D4D74E297304BA688E930D7A",
+  "published": "2026-12-09T15:54:56Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/5996224461?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=04D9A5C7C9E26102D4D74E297304BA688E930D7A"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "29 956 – 29 956 £",
+  "snippet": "Insurance Account Handler / Broker – Commercial & Personal Lines Location: Kent (Office-based) Exciting Opportunity for an Experienced Insurance Broker / Account Handler Are you an experienced insurance professional with a strong understanding of the Commercial and Personal Lines markets? Do you enjoy finding solutions, building relationships with insurers and using your market knowledge to secure",
+  "initial": false
+ },
+ {
+  "id": "f28f5edb2223333c",
+  "ids": [
+   "f28f5edb2223333c"
+  ],
+  "fuzzy": "graduate transfer operations analyst|trading212|london",
+  "title": "Graduate Transfer Operations Analyst",
+  "company": "Trading212",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T10:26:10Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "35 568 – 35 568 £",
+  "snippet": "Our mission is to enable everyone to build wealth We're reinventing how trading and investing work by building exceptional products people love. We move fast, set a high bar, and expect excellence from everyone on the team. Today, more than 7 million clients trust us with over €60 billion in assets, a testament to the scale and trust we've built, and we're only getting started. The role We're look",
+  "initial": false
+ },
+ {
+  "id": "72ecf6c2605e2d38",
+  "ids": [
+   "72ecf6c2605e2d38"
+  ],
+  "fuzzy": "operations analyst fixed income cash trade support|morgan stanley|london",
+  "title": "Operations Analyst - Fixed Income Cash Trade Support",
+  "company": "Morgan Stanley",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5995803917?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T10:17:42Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5995803917?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque",
+   "Marchés et sales"
+  ],
+  "score": 7,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 627 – 40 627 £",
+  "snippet": "The Fixed Income Cash Trade Support team is part of the firms Trading Operations division and provides direct support to a number of the firms EMEA trading desks: Investment Grade; High Yield & Distressed; European Commercial Paper; Emerging Markets, Structured Products, EU Govt Bonds and Agency products. This is an Analyst level position based in the London location. In addition the team support ",
+  "initial": false
+ },
+ {
+  "id": "300e20aba1f8a4ab",
+  "ids": [
+   "300e20aba1f8a4ab"
+  ],
+  "fuzzy": "corporate banking analyst summer 2028 new york|bank of montreal|new",
+  "title": "Corporate Banking Analyst Summer 2028 - New York",
+  "company": "Bank of Montreal",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5996028876?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T08:19:19Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5996028876?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "95 000 – 95 000 $",
+  "snippet": "Application Deadline: 01/22/2027 Address: 151 W 42nd Street Job Family Group: Capital Mrkts Sales & Service Corporate Banking Summer Analyst BMO Capital Markets BMO Capital Markets is a leading, full-service North American-based financial services provider offering equity and debt underwriting, corporate lending and project financing, merger and acquisitions advisory services, securitization, trea",
+  "initial": false
+ },
+ {
+  "id": "a88f93b13a00bedc",
+  "ids": [
+   "a88f93b13a00bedc"
+  ],
+  "fuzzy": "corporate banking us diversified corporate leveraged banking analyst summer 2028 new york|bank of montreal|new",
+  "title": "Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - New York",
+  "company": "Bank of Montreal",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5995895635?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T07:23:59Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5995895635?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "105 000 – 105 000 $",
+  "snippet": "Application Deadline: 01/22/2027 Address: 151 W 42nd Street Job Family Group: Capital Mrkts Sales & Service Corporate Banking Summer Analyst – US Diversified Corporate & Leveraged Banking BMO Capital Markets BMO Capital Markets is a leading, full-service North American-based financial services provider offering equity and debt underwriting, corporate lending and project financing, merger and acqui",
+  "initial": false
+ },
+ {
+  "id": "4c728ff05c8869b3",
+  "ids": [
+   "4c728ff05c8869b3"
+  ],
+  "fuzzy": "etf sales trader 2027 graduate program august start|old mission|new",
+  "title": "ETF Sales Trader - 2027 Graduate Program (August Start)",
+  "company": "Old Mission",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5995676935?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T02:27:39Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5995676935?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque",
+   "Marchés et sales"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "100 000 – 100 000 $",
+  "snippet": "Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement. About the Position As a Ju",
+  "initial": false
+ },
+ {
+  "id": "2e89014a766f9e45",
+  "ids": [
+   "2e89014a766f9e45"
+  ],
+  "fuzzy": "trading analyst|xtx markets|new",
+  "title": "Trading Analyst",
+  "company": "XTX Markets",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5995870167?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T06:30:16Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5995870167?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "260 000 – 280 000 $",
+  "snippet": "The Firm XTX Markets is a leading algorithmic trading firm. We build models that forecast prices for more than 53,000 financial instruments across equities, fixed income, currencies, and commodities. Those forecasts are used to trade on exchanges and other venues and provide liquidity to clients worldwide. The firm trades over $250bn a day across 35 countries and has over 300 employees in London, ",
+  "initial": false
+ },
+ {
+  "id": "931ae78156079406",
+  "ids": [
+   "931ae78156079406"
+  ],
+  "fuzzy": "ship broker tanker operation singapore|sea beyond|singapore",
+  "title": "Ship Broker | Tanker Operation | Singapore",
+  "company": "Sea & Beyond",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5995717513?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-09T15:55:04Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5995717513?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "1 440 – 2 520 S$",
+  "snippet": "We are looking for an experienced Lead / Senior Ship Broker – Tankers to join the commercial team of an international maritime group in Singapore. The role involves developing and leading a tanker broking desk, originating and closing spot, project, and time charter fixtures, and building strong relationships with shipowners, charterers, oil majors, and commodity traders. The ideal candidate shoul",
+  "initial": false
+ },
+ {
+  "id": "f2d56575ac3c3bb8",
+  "ids": [
+   "f2d56575ac3c3bb8"
+  ],
+  "fuzzy": "australian power trader|in commodities us|singapore",
+  "title": "Australian Power Trader",
+  "company": "In Commodities US LLC",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5994301011?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-08T15:53:06Z",
+  "first_seen": "2026-12-09T18:08:37Z",
+  "last_seen": "2026-12-09T18:08:37Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5994301011?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "2 160 – 4 200 S$",
+  "snippet": "Join a highly experienced, established power trading desk - backed by long-term PPAs, a solid OTC framework and strong capital. We're not your average trading house. At InCommodities, we combine market fundamentals, statistical edge and technology to rethink how power is traded. Since 2017, data and tech haven't been an afterthought - they're core to how we work. We've grown from Europe and North ",
+  "initial": false
+ },
+ {
   "id": "49277742c751a17d",
   "ids": [
    "49277742c751a17d"
@@ -11,7 +463,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994933324?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T19:57:04Z",
   "first_seen": "2026-12-09T02:48:58Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +493,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994874143?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T18:02:19Z",
   "first_seen": "2026-12-09T02:48:58Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -93,7 +545,8 @@
  {
   "id": "e3cd10539bfcac44",
   "ids": [
-   "e3cd10539bfcac44"
+   "e3cd10539bfcac44",
+   "a3cd38100f4044d0"
   ],
   "fuzzy": "financial analyst amazon leo|amazon|london",
   "title": "Financial Analyst, Amazon Leo",
@@ -102,7 +555,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994408249?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T10:16:14Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -132,7 +585,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994685345?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T14:27:17Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -162,7 +615,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994433124?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T10:33:20Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -222,7 +675,7 @@
   "url": "https://www.adzuna.sg/details/5994301340?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T15:54:08Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -282,7 +735,7 @@
   "url": "https://www.adzuna.fr/details/5993850607?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T01:44:57Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -312,7 +765,7 @@
   "url": "https://www.adzuna.fr/details/5993405649?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T14:23:54Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -342,7 +795,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5993572100?se=JnKwQcby8RGNsqexECb0yA&utm_medium=api&utm_source=d0504545&v=768FA9494616D942ED3BF2B012BBA003E5F6A60A",
   "published": "2026-12-07T17:58:27Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -372,7 +825,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5993506193?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T16:25:16Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -402,7 +855,7 @@
   "url": "https://www.adzuna.com/details/5993596455?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T13:51:59Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -762,7 +1215,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5993266755?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T10:56:58Z",
   "first_seen": "2026-12-07T15:52:00Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -822,7 +1275,7 @@
   "url": "https://www.adzuna.com/details/5991977637?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T00:42:24Z",
   "first_seen": "2026-12-07T15:52:00Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -852,7 +1305,7 @@
   "url": "https://www.adzuna.sg/details/5993049433?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T15:45:37Z",
   "first_seen": "2026-12-07T15:52:00Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -882,7 +1335,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992668917?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T20:17:51Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -912,7 +1365,7 @@
   "url": "https://www.adzuna.com/details/5992544158?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T11:05:34Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -972,7 +1425,7 @@
   "url": "https://www.adzuna.sg/details/5992589171?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T01:22:13Z",
   "first_seen": "2026-12-06T21:59:24Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1003,7 +1456,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992204945?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T10:15:34Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1033,7 +1486,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992230509?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T10:22:18Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1153,7 +1606,7 @@
   "url": "https://www.adzuna.sg/details/5991992633?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:55:15Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1183,7 +1636,7 @@
   "url": "https://www.adzuna.sg/details/5991982806?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:49:09Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1213,7 +1666,7 @@
   "url": "https://www.adzuna.sg/details/5991982128?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:47:39Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1243,7 +1696,7 @@
   "url": "https://www.adzuna.sg/details/5991978377?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T13:44:44Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5577,7 +6030,7 @@
   "url": "https://www.adzuna.fr/details/5981088596?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T20:56:54Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5663,7 +6116,8 @@
   "ids": [
    "41fe6de5a0cdf757",
    "5faccf7a1473c491",
-   "ff242c19de98affe"
+   "ff242c19de98affe",
+   "51e554b678def590"
   ],
   "fuzzy": "insurance broker|reed|london",
   "title": "Insurance Broker",
@@ -5672,7 +6126,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5980858193?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T15:00:38Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-08T16:57:26Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5945,7 +6399,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790627?se=MBMFKO7p8RG_-5ugYQfc3w&utm_medium=api&utm_source=d0504545&v=A3F78304F724E492B750D961CB59552FD5515400",
   "published": "2026-11-26T14:56:55Z",
   "first_seen": "2026-11-26T23:07:54Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7422,7 +7876,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5977566092?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-24T21:00:13Z",
   "first_seen": "2026-11-24T23:58:26Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7696,7 +8150,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5976383998?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-23T19:28:36Z",
   "first_seen": "2026-11-24T02:25:22Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -9694,7 +10148,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -15573,7 +16027,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5954714069?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T23:26:06Z",
   "first_seen": "2026-11-06T12:17:55Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -16211,7 +16665,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5954027880?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T08:34:06Z",
   "first_seen": "2026-11-05T12:35:22Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19307,7 +19761,7 @@
   "url": "https://www.adzuna.fr/details/5947321827?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-31T01:30:49Z",
   "first_seen": "2026-10-31T10:29:29Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20235,7 +20689,8 @@
   "id": "16c081fa35b3cce6",
   "ids": [
    "16c081fa35b3cce6",
-   "bcaaf328b9172bd4"
+   "bcaaf328b9172bd4",
+   "6564fe945187d963"
   ],
   "fuzzy": "peo customer success specialist broker partners|niural|new",
   "title": "PEO Customer Success Specialist, Broker Partners",
@@ -20244,7 +20699,7 @@
   "url": "https://www.adzuna.com/details/5946055929?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-29T14:55:40Z",
   "first_seen": "2026-10-30T10:57:10Z",
-  "last_seen": "2026-11-11T11:59:07Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -21845,7 +22300,8 @@
   "ids": [
    "5fbf513ed7532c81",
    "2815f453cf0a81cd",
-   "9ab489a5bb36562a"
+   "9ab489a5bb36562a",
+   "86c2954a8afbb9f4"
   ],
   "fuzzy": "controleur financier private equity|fed|1er",
   "title": "Contrôleur Financier - Private Equity",
@@ -21854,7 +22310,7 @@
   "url": "https://www.adzuna.fr/details/5943891622?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T02:38:47Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-11-28T21:10:10Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -22798,7 +23254,7 @@
   "url": "https://www.adzuna.fr/details/5942895608?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-27T02:35:14Z",
   "first_seen": "2026-10-27T09:55:32Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -22854,7 +23310,8 @@
   "id": "46e7e6c60a6c0cb9",
   "ids": [
    "46e7e6c60a6c0cb9",
-   "10da905cfb471cc5"
+   "10da905cfb471cc5",
+   "5830e994e8c74161"
   ],
   "fuzzy": "gestionnaire middle office h f|adsearch|8eme",
   "title": "Gestionnaire middle office (H/F)",
@@ -22863,7 +23320,7 @@
   "url": "https://www.adzuna.fr/details/5942676365?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-26T19:39:14Z",
   "first_seen": "2026-10-27T09:55:32Z",
-  "last_seen": "2026-10-31T20:08:38Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
@@ -22955,7 +23412,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5942767924?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-26T21:42:14Z",
   "first_seen": "2026-10-27T09:55:32Z",
-  "last_seen": "2026-12-09T02:48:58Z",
+  "last_seen": "2026-12-09T18:08:37Z",
   "sources": [
    {
     "source": "adzuna",
