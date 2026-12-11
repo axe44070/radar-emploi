@@ -1,5 +1,485 @@
 [
  {
+  "id": "2dd3a2d0892e9c28",
+  "ids": [
+   "2dd3a2d0892e9c28"
+  ],
+  "fuzzy": "consultant middle office sante h f|diot siaci|paris",
+  "title": "Consultant Middle Office Santé H/F",
+  "company": "DIOT-SIACI",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5998918670?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T04:53:24Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5998918670?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 70 000 €",
+  "snippet": "Diot-Siaci est un leader européen du conseil et du courtage en assurance et réassurance en France comme à l'international, avec plus de 8000 collaborateurs et un chiffre d'affaires de plus d'un milliard d'euros (2024). Notre Groupe propose des solutions sur mesure pour ses clients en assurances de personnes, de biens, de responsabilités et de conseil RH. Notre Direction Service Client Enreprises, ",
+  "initial": false
+ },
+ {
+  "id": "f398d028cb3537a1",
+  "ids": [
+   "f398d028cb3537a1"
+  ],
+  "fuzzy": "consultant middle office titrisation h f|quanteam|paris",
+  "title": "Consultant Middle Office Titrisation H/F",
+  "company": "QUANTEAM",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/5998918333?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T04:53:22Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/5998918333?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Détails de L'OFFRE Dans le cadre du développement des activités de titrisation, au sein d'un de nos clients spécialisé en finance de marché, nous recherchons un(e) chargé(e) middle office titrisation. Le ou la consultant(e) participera à différentes missions sur le périmètre de la titrisation et assistera le front office lors de la mise en place d'opération, de la gestion du risk management et du ",
+  "initial": false
+ },
+ {
+  "id": "c3b7d86231532a8e",
+  "ids": [
+   "c3b7d86231532a8e"
+  ],
+  "fuzzy": "finance analyst|harper may|blackfriars",
+  "title": "Finance Analyst",
+  "company": "Harper May",
+  "location": "Blackfriars, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000103292?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T20:06:53Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6000103292?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 65 000 £",
+  "snippet": "Harper May is working with a London-based financial services firm that manages assets across multiple client portfolios. The business is mid-market, privately owned, and has grown steadily over the past five years through organic expansion and selective M&A. As regulatory requirements have tightened and client expectations around reporting have shifted, the finance function is being strengthened t",
+  "initial": false
+ },
+ {
+  "id": "6accbf1075bbaa53",
+  "ids": [
+   "6accbf1075bbaa53"
+  ],
+  "fuzzy": "finance analyst|harper may|oxford",
+  "title": "Finance Analyst",
+  "company": "Harper May",
+  "location": "Oxford Circus, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000103279?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T20:06:52Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6000103279?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 £",
+  "snippet": "Harper May is partnering with a scaling, international direct-to-consumer brand on the appointment of a Finance Analyst into the commercial finance team. The business is well-funded, growing rapidly across multiple international markets, and is recognised as one of the leading operators in its category. This is a step into a high-performing finance function inside a business that is genuinely goin",
+  "initial": false
+ },
+ {
+  "id": "6952ca3613fa146e",
+  "ids": [
+   "6952ca3613fa146e"
+  ],
+  "fuzzy": "crude oil trader selby jennings|selby jennings|london",
+  "title": "Crude Oil Trader - Selby Jennings",
+  "company": "Selby Jennings",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000045825?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T19:00:01Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6000045825?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "48 517 – 48 517 £",
+  "snippet": "Crude Oil Trader Global Energy Trading Firm | Overview A leading international energy trading company is seeking an experienced Crude Oil Trader to join its global trading platform. The successful candidate will be responsible for originating, structuring and executing physical crude oil transactions, managing trading risk, identifying arbitrage opportunities and contributing directly to desk prof",
+  "initial": false
+ },
+ {
+  "id": "54306d1ec30681ef",
+  "ids": [
+   "54306d1ec30681ef"
+  ],
+  "fuzzy": "international facultative reinsurance broker part time|insure recruitment|london",
+  "title": "International Facultative Reinsurance Broker (Part Time)",
+  "company": "Insure Recruitment",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000025578?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T18:11:33Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6000025578?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "78 037 – 78 037 £",
+  "snippet": "Genuinely part-time roles in international broking are rare. This one lets you keep placing business, negotiating with underwriters and working with overseas clients, three days a week, with two days back for whatever matters most to you. Insure Recruitment is partnering with a long-established, independent Lloyd’s insurance and reinsurance broker to appoint an International Facultative Reinsuranc",
+  "initial": false
+ },
+ {
+  "id": "f2a5d38d9f380a6f",
+  "ids": [
+   "f2a5d38d9f380a6f"
+  ],
+  "fuzzy": "us cyber broker|harrison holgate|london",
+  "title": "US Cyber Broker",
+  "company": "Harrison Holgate",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000025318?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T18:11:29Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6000025318?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "55 000 – 65 000 £",
+  "snippet": "US Cyber Broker Location: London Travel: Regular travel to the US Experience: 4 years' experience The Opportunity An exciting opportunity has arisen for an experienced US Cyber Broker to join an established and growing US Cyber team based in London. The successful candidate will play an integral role in developing and managing the firm's US cyber portfolio, working closely with an established team",
+  "initial": false
+ },
+ {
+  "id": "ce9abef41ebd1f57",
+  "ids": [
+   "ce9abef41ebd1f57"
+  ],
+  "fuzzy": "property finance broker|dobson welch|london",
+  "title": "Property Finance Broker",
+  "company": "Dobson Welch",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5999348207?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T10:23:38Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5999348207?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 £",
+  "snippet": "Property Finance Broker / Real Estate Finance Adviser Location: Mayfair, West London – working arrangements to be confirmed Salary: £40,000–£50,000 basic, depending on experience, plus excellent commission My client is looking to recruit a commercially minded property finance professional to support the growth of its real estate finance advisory business. Working closely with the senior team, the ",
+  "initial": false
+ },
+ {
+  "id": "a33c72feb36a9c0b",
+  "ids": [
+   "a33c72feb36a9c0b"
+  ],
+  "fuzzy": "broker|wtw|fenchurch",
+  "title": "Broker",
+  "company": "WTW",
+  "location": "Fenchurch St, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/5997280587?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-10T10:24:10Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/5997280587?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "48 848 – 48 848 £",
+  "snippet": "Description Junior Broker position within the Facultative GB business unit. Responsibility for placing, retention and servicing of existing LatAm and Caribbean cedants as well as the development and successful conversion of new business. Exciting opportunity to join a team that has high growth targets and will be looking to win significant new business in the near future; considerable opportunitie",
+  "initial": false
+ },
+ {
+  "id": "1c811e911285963c",
+  "ids": [
+   "1c811e911285963c"
+  ],
+  "fuzzy": "aviation broker|marsh mclennan|london",
+  "title": "Aviation Broker",
+  "company": "Marsh McLennan",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5997273590?se=dii6Aqf18RG9NM55dANeqw&utm_medium=api&utm_source=d0504545&v=E152E40BE5679A97F9B754470B7BB9949C338170",
+  "published": "2026-12-10T10:19:45Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/5997273590?se=dii6Aqf18RG9NM55dANeqw&utm_medium=api&utm_source=d0504545&v=E152E40BE5679A97F9B754470B7BB9949C338170"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "58 967 – 58 967 £",
+  "snippet": "Company: Guy Carpenter Description: We are seeking a talented professional to join Marsh Re. This is an excellent opportunity for someone currently working in the insurance or reinsurance sector who is looking to broaden their expertise and contribute to one of the world’s leading reinsurance firms. In this role, you will work closely with both internal and external stakeholders to deliver excepti",
+  "initial": false
+ },
+ {
+  "id": "a0f5db7cb18ba7b3",
+  "ids": [
+   "a0f5db7cb18ba7b3"
+  ],
+  "fuzzy": "agency trader|red clover hr|new",
+  "title": "Agency Trader",
+  "company": "Red Clover HR",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/land/ad/5999866719?se=fJPNBaf18RGj6o5JssM-ew&utm_medium=api&utm_source=d0504545&v=18411B99E19BBDE12F39E67AB7F23E9F49596D87",
+  "published": "2026-12-11T10:52:28Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/land/ad/5999866719?se=fJPNBaf18RGj6o5JssM-ew&utm_medium=api&utm_source=d0504545&v=18411B99E19BBDE12F39E67AB7F23E9F49596D87"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "155 623 – 155 623 $",
+  "snippet": "Job Description Job Description Description About the Company: A small midtown NYC broker-dealer, registered with the SEC and a member of FINRA and SIPC, clears transactions and custodies client assets through Pershing LLC, a Bank of New York Mellon Corporation, the world’s leading provider of clearing solutions. Through our experienced financial service professionals, coupled with our relationshi",
+  "initial": false
+ },
+ {
+  "id": "faf8a0f0e767b072",
+  "ids": [
+   "faf8a0f0e767b072"
+  ],
+  "fuzzy": "latam and us offshore sales analyst associate|morgan stanley|new",
+  "title": "Latam and US Offshore Sales Analyst/Associate",
+  "company": "Morgan Stanley",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/5999024888?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T00:32:28Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/5999024888?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "70 000 – 124 000 $",
+  "snippet": "Morgan Stanley Investment Management (“MSIM”), together with its investment advisory affiliates, operates in 26 countries with $2 Tn in assets under management or supervision as of June 30, 2026. MSIM strives to provide outstanding long-term investment performance, service and a comprehensive suite of investment management solutions to a diverse client base, which includes governments, institution",
+  "initial": false
+ },
+ {
+  "id": "e64e1c8b01b443ba",
+  "ids": [
+   "e64e1c8b01b443ba"
+  ],
+  "fuzzy": "software engineer post trade middle office|tokka labs|singapore",
+  "title": "Software Engineer, Post-Trade & Middle Office",
+  "company": "Tokka Labs",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5999219843?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T15:57:41Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5999219843?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "1 200 – 2 160 S$",
+  "snippet": "About Tokka Labs Tokka Labs is a Singapore-based proprietary trading firm and market maker in digital assets and tokenised real-world assets, bringing traditional instruments into markets that never close. Our team has built and run trading businesses at top-tier global firms, and we bring that rigour to on-chain markets, where continuous trading and evolving market structure create problems with ",
+  "initial": false
+ },
+ {
+  "id": "cceccdc73068002e",
+  "ids": [
+   "cceccdc73068002e"
+  ],
+  "fuzzy": "graduate analyst program 2027 fixed income sales|mizuho securities|singapore",
+  "title": "Graduate Analyst Program 2027, Fixed Income Sales",
+  "company": "Mizuho Securities",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5999976178?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-12T01:20:42Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5999976178?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "",
+  "snippet": "Why Mizuho Within the APAC entities of Mizuho Securities, our greatest asset is our people, and we are committed to promoting a vibrant and supportive environment full of opportunities. Just like our global client and customer base, our people come from diverse backgrounds and our success is supported by our creativity, teamwork, and collective abilities as individuals to exceed the dynamic needs ",
+  "initial": false
+ },
+ {
+  "id": "06a970074dd04fe6",
+  "ids": [
+   "06a970074dd04fe6"
+  ],
+  "fuzzy": "institutional equity sales leader asia pacific|cantor|singapore",
+  "title": "Institutional Equity Sales Leader, Asia-Pacific",
+  "company": "Cantor",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5999224555?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T16:01:07Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5999224555?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "2 160 – 4 200 S$",
+  "snippet": "Cantor Fitzgerald is seeking an experienced Global Equity Sales professional to join its Equities business in Singapore. The role focuses on growing the firm's institutional equities franchise by developing relationships with hedge funds, long-only asset managers, sovereign wealth funds, and other buyside clients across Singapore and Asia. Applicants should bring 8 years of relevant experience, es",
+  "initial": false
+ },
+ {
+  "id": "da901af52686794f",
+  "ids": [
+   "da901af52686794f"
+  ],
+  "fuzzy": "global equity sales|cantor|singapore",
+  "title": "Global Equity Sales",
+  "company": "Cantor",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/5999222769?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-11T15:59:44Z",
+  "first_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-11T21:08:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/5999222769?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "2 160 – 4 200 S$",
+  "snippet": "Cantor Fitzgerald is a leading global financial services provider, offering an extensive range of products and services in the equity and fixed income capital markets. Cantor Fitzgerald has offices in North America, Latin America, London, Paris, Milan, Nyon, Hong Kong, Singapore and Tel Aviv. Title: Global Equity Sales Role Summary We are seeking an experienced Global Equity Sales professional to ",
+  "initial": false
+ },
+ {
   "id": "c4336a65c44a87f0",
   "ids": [
    "c4336a65c44a87f0"
@@ -11,7 +491,7 @@
   "url": "https://www.adzuna.fr/details/5998130693?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T17:55:33Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +521,7 @@
   "url": "https://www.adzuna.fr/details/5997828977?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T13:51:42Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +551,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5998289258?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T20:02:00Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -101,7 +581,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5998233926?se=fsxjVQT18RGixoq3pHH4MA&utm_medium=api&utm_source=d0504545&v=2AFCF3926B2FD1EB76CC41FBEE45F21E0FFD2837",
   "published": "2026-12-10T18:07:31Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -131,7 +611,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5997646007?se=fsxjVQT18RGixoq3pHH4MA&utm_medium=api&utm_source=d0504545&v=355348B0819C05E9BF40467936B8B091EBD2B64F",
   "published": "2026-12-10T11:46:40Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +641,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5997280962?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T10:24:15Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -191,7 +671,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5998651217?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T23:25:05Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -221,7 +701,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5997647704?se=JB1YVgT18RG8CPNo8T9akA&utm_medium=api&utm_source=d0504545&v=238AC036C0109B49EB4C83E6779D7692FAA79EF9",
   "published": "2026-12-10T11:47:07Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -251,7 +731,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5997458404?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T10:58:23Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -311,7 +791,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5998277970?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T19:47:38Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -341,7 +821,7 @@
   "url": "https://www.adzuna.com/details/5997757991?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T07:22:21Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -373,7 +853,7 @@
   "url": "https://www.adzuna.com/details/5997868234?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T08:17:58Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -403,7 +883,7 @@
   "url": "https://www.adzuna.de/details/5998205981?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T18:25:38Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -433,7 +913,7 @@
   "url": "https://www.adzuna.sg/details/5997185936?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T16:00:00Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -493,7 +973,7 @@
   "url": "https://www.adzuna.fr/details/5996931766?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T05:26:54Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -523,7 +1003,7 @@
   "url": "https://www.adzuna.fr/details/5996794431?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T04:02:17Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -553,7 +1033,7 @@
   "url": "https://www.adzuna.fr/details/5996023553?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T14:18:12Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -583,7 +1063,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5996340274?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T18:07:08Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -613,7 +1093,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5996229830?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T16:04:44Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -643,7 +1123,7 @@
   "url": "https://www.adzuna.com/details/5997143251?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T02:29:55Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -673,7 +1153,7 @@
   "url": "https://www.adzuna.com/land/ad/5996311149?se=FFeBi2308RGlIsxci8HGXA&utm_medium=api&utm_source=d0504545&v=B96D9E1DDB43D3B87EC52D6FF51A948F4CE89DFE",
   "published": "2026-12-09T12:47:46Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -733,7 +1213,7 @@
   "url": "https://www.adzuna.ch/details/5996867703?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T05:03:37Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -763,7 +1243,7 @@
   "url": "https://www.adzuna.ch/details/5996823431?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T04:47:44Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -793,7 +1273,7 @@
   "url": "https://www.adzuna.sg/land/ad/5996960855?se=1h55kW308RGlIsxci8HGXA&utm_medium=api&utm_source=d0504545&v=54FA0A720EE49DAE46636AA5C30B3C3F233CE59F",
   "published": "2026-12-10T12:44:23Z",
   "first_seen": "2026-12-10T07:44:46Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -823,7 +1303,7 @@
   "url": "https://www.adzuna.fr/details/5996264395?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T17:53:53Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -853,7 +1333,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995848212?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:30:55Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -883,7 +1363,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994429847?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T10:30:14Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -913,7 +1393,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995830012?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:23:37Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -943,7 +1423,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230661?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=8ADB48E6910AC187585CACE7AEB44BE21D456F78",
   "published": "2026-12-09T16:06:59Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -973,7 +1453,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996230516?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=BBE185D452EDACCD7CF6F36A388061308B76A474",
   "published": "2026-12-09T16:06:29Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1003,7 +1483,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996224461?se=enCXgfvz8RGlS_ufbkt3EA&utm_medium=api&utm_source=d0504545&v=04D9A5C7C9E26102D4D74E297304BA688E930D7A",
   "published": "2026-12-09T15:54:56Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1033,7 +1513,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:26:10Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1094,7 +1574,7 @@
   "url": "https://www.adzuna.com/details/5996028876?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T08:19:19Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1124,7 +1604,7 @@
   "url": "https://www.adzuna.com/details/5995895635?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T07:23:59Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1154,7 +1634,7 @@
   "url": "https://www.adzuna.com/details/5995676935?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T02:27:39Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1185,7 +1665,7 @@
   "url": "https://www.adzuna.com/details/5995870167?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T06:30:16Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1245,7 +1725,7 @@
   "url": "https://www.adzuna.sg/details/5994301011?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T15:53:06Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1275,7 +1755,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994933324?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T19:57:04Z",
   "first_seen": "2026-12-09T02:48:58Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1305,7 +1785,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994874143?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T18:02:19Z",
   "first_seen": "2026-12-09T02:48:58Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1397,7 +1877,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994685345?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T14:27:17Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1427,7 +1907,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5994433124?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T10:33:20Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1457,7 +1937,7 @@
   "url": "https://www.adzuna.com/details/5994727310?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T10:44:38Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1487,7 +1967,7 @@
   "url": "https://www.adzuna.sg/details/5994301340?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T15:54:08Z",
   "first_seen": "2026-12-08T16:57:26Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1517,7 +1997,7 @@
   "url": "https://www.adzuna.fr/details/5994042896?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T04:50:39Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1547,7 +2027,7 @@
   "url": "https://www.adzuna.fr/details/5993850607?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-08T01:44:57Z",
   "first_seen": "2026-12-08T05:14:54Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1688,7 +2168,8 @@
  {
   "id": "2bd8bb58d85ba1dc",
   "ids": [
-   "2bd8bb58d85ba1dc"
+   "2bd8bb58d85ba1dc",
+   "c219e7484ddcb197"
   ],
   "fuzzy": "charge middle office h f|adecco|paris",
   "title": "Chargé Middle Office H/F",
@@ -1697,7 +2178,7 @@
   "url": "https://www.adzuna.fr/details/5993297392?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T12:48:26Z",
   "first_seen": "2026-12-07T15:52:00Z",
-  "last_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1710,7 +2191,7 @@
   "score": 3,
   "to_check": false,
   "priority": false,
-  "contract": "",
+  "contract": "contract",
   "salary": "1 900 – 2 167 €",
   "snippet": "Votre mission Nous recherchons pour l'un de nos clients, un acteur majeur dans le secteur bancaire, un Chargé Middle Office H/F pour une mission d'intérim de 6 mois, renouvelable. Au sein d'un service dédié aux régularisations bancaires (type MPIVGM), le Chargé Middle Office H/F assure le traitement administratif des dossiers clients et contribue à la fiabilisation des données, dans le respect des",
   "initial": false
@@ -2268,7 +2749,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5992204945?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-06T10:15:34Z",
   "first_seen": "2026-12-06T13:46:27Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5399,7 +5880,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5985419456?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-01T23:23:40Z",
   "first_seen": "2026-12-02T04:47:16Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6843,7 +7324,7 @@
   "url": "https://www.adzuna.fr/details/5981088596?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T20:56:54Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6907,7 +7388,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5981108681?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T21:04:14Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6940,7 +7421,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5980858193?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T15:00:38Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7213,7 +7694,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790627?se=MBMFKO7p8RG_-5ugYQfc3w&utm_medium=api&utm_source=d0504545&v=A3F78304F724E492B750D961CB59552FD5515400",
   "published": "2026-11-26T14:56:55Z",
   "first_seen": "2026-11-26T23:07:54Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -8964,7 +9445,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5976383998?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-23T19:28:36Z",
   "first_seen": "2026-11-24T02:25:22Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -9560,7 +10041,8 @@
   "ids": [
    "59d62f3452cfd39f",
    "daa10c7cf842e104",
-   "f953a36f63da4347"
+   "f953a36f63da4347",
+   "ac74e38493d4c430"
   ],
   "fuzzy": "remote real estate broker|turing|new",
   "title": "Remote Real Estate Broker",
@@ -9569,7 +10051,7 @@
   "url": "https://www.adzuna.com/details/5972743690?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T05:31:12Z",
   "first_seen": "2026-11-21T12:51:45Z",
-  "last_seen": "2026-12-06T21:59:24Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -10962,7 +11444,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -11423,7 +11905,7 @@
   "url": "https://www.adzuna.com/details/5969416394?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-17T16:02:24Z",
   "first_seen": "2026-11-17T22:30:58Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -11784,7 +12266,7 @@
   "url": "https://www.adzuna.fr/details/5967613808?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-16T11:01:16Z",
   "first_seen": "2026-11-16T12:58:58Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -14779,7 +15261,7 @@
   "url": "https://www.adzuna.sg/details/5961417693?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-11T17:07:09Z",
   "first_seen": "2026-11-11T11:59:07Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -15259,7 +15741,8 @@
  {
   "id": "5b4828900a453bf0",
   "ids": [
-   "5b4828900a453bf0"
+   "5b4828900a453bf0",
+   "c50e3edd061ea7ba"
   ],
   "fuzzy": "investor relations analyst private equity h f|cpa partner|paris",
   "title": "Investor Relations Analyst - Private Equity H/F",
@@ -15268,7 +15751,7 @@
   "url": "https://www.adzuna.fr/details/5958669958?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-09T04:31:28Z",
   "first_seen": "2026-11-09T13:08:19Z",
-  "last_seen": "2026-11-09T23:03:40Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -16844,7 +17327,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5954714069?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T23:26:06Z",
   "first_seen": "2026-11-06T12:17:55Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17482,7 +17965,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5954027880?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T08:34:06Z",
   "first_seen": "2026-11-05T12:35:22Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18358,7 +18841,8 @@
  {
   "id": "1ca6d78acc5bd129",
   "ids": [
-   "1ca6d78acc5bd129"
+   "1ca6d78acc5bd129",
+   "d4c6f4318fee3983"
   ],
   "fuzzy": "zar interdealer broker|cross border talents|london",
   "title": "ZAR Interdealer Broker",
@@ -18367,7 +18851,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5952333975?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-04T03:37:59Z",
   "first_seen": "2026-11-04T12:20:46Z",
-  "last_seen": "2026-11-07T20:59:57Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -20578,7 +21062,7 @@
   "url": "https://www.adzuna.fr/details/5947321827?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-31T01:30:49Z",
   "first_seen": "2026-10-31T10:29:29Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -23127,7 +23611,7 @@
   "url": "https://www.adzuna.fr/details/5943891622?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-28T02:38:47Z",
   "first_seen": "2026-10-28T10:42:18Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -24071,7 +24555,7 @@
   "url": "https://www.adzuna.fr/details/5942895608?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-27T02:35:14Z",
   "first_seen": "2026-10-27T09:55:32Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -24137,7 +24621,7 @@
   "url": "https://www.adzuna.fr/details/5942676365?utm_medium=api&utm_source=d0504545",
   "published": "2026-10-26T19:39:14Z",
   "first_seen": "2026-10-27T09:55:32Z",
-  "last_seen": "2026-12-11T01:44:21Z",
+  "last_seen": "2026-12-11T21:08:43Z",
   "sources": [
    {
     "source": "adzuna",
