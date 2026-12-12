@@ -4709,5 +4709,46 @@
   "duration_s": 31.2,
   "notification_errors": [],
   "events": []
+ },
+ {
+  "at": "2026-12-12T19:54:18Z",
+  "sources": {
+   "francetravail": {
+    "status": "erreur",
+    "error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+   },
+   "apec": {
+    "status": "erreur",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre"
+   },
+   "adzuna": {
+    "status": "ok",
+    "raw": 595,
+    "kept": 76,
+    "new": 16,
+    "merged": 2
+   }
+  },
+  "new": 16,
+  "merged": 2,
+  "initial": 0,
+  "purged": 0,
+  "warnings": [],
+  "duration_s": 17.9,
+  "notification_errors": [],
+  "events": [
+   {
+    "type": "panne",
+    "source": "francetravail",
+    "failures": 152,
+    "error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+   },
+   {
+    "type": "panne",
+    "source": "apec",
+    "failures": 152,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre"
+   }
+  ]
  }
 ]
