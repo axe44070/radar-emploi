@@ -1,5 +1,1056 @@
 [
  {
+  "id": "45c1055cc88206f6",
+  "ids": [
+   "45c1055cc88206f6"
+  ],
+  "fuzzy": "analyste financier immobilier bfi f h|bred banque populaire|paris",
+  "title": "Analyste financier - Immobilier (BFI) - F/H",
+  "company": "BRED Banque Populaire",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006530501?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:42:31Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006530501?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 52 000 €",
+  "snippet": "Description de l'entreprise Et si vous mettiez votre talent au service d’une banque coopérative ? Rejoignez BRED Banque Populaire ! Banque de proximité, BRED banque populaire agit au cœur de ses territoires : Île-de-France, Normandie, Outre-Mer et à l’international, en accompagnant durablement 1,6 million de clients sociétaires. En nous rejoignant, vous intégrez une entreprise du groupe BPCE qui v",
+  "initial": false
+ },
+ {
+  "id": "f45722d98448d858",
+  "ids": [
+   "f45722d98448d858"
+  ],
+  "fuzzy": "analyste financier marches internationaux cdi|banque wormser freres|paris",
+  "title": "Analyste Financier Marchés Internationaux (CDI)",
+  "company": "Banque Wormser Frères",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006491990?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:36:08Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006491990?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 90 000 €",
+  "snippet": "Le poste Au sein d’une équipe à taille humaine et sous la responsabilité d’un Analyste-Gérant Senior, vous contribuerez à la gestion de nos fonds et mandats. L’analyse actions sera au cœur de votre activité, avec une participation aux autres dimensions du processus d’investissement. Réaliser l’analyse fondamentale, financière et extra-financière de sociétés cotées américaines et européennes. Rédig",
+  "initial": false
+ },
+ {
+  "id": "4daec2eef380d51f",
+  "ids": [
+   "4daec2eef380d51f"
+  ],
+  "fuzzy": "analyste private equity f h|michael page|paris",
+  "title": "Analyste Private Equity (F/H)",
+  "company": "Michael Page France",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006544960?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:44:11Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006544960?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 80 000 €",
+  "snippet": "Société de gestion Au moins une première expérience en private equity Notre client Notre client est une société de gestion spécialisé en private equity. Poste et missions En tant qu'analyste Private Equity, vos missions s'articuleront autour des activités suivantes : Analyser les opportunités d'investissement afin d'évaluer leur pertinence financière et stratégique ; Préparer des modèles financier",
+  "initial": false
+ },
+ {
+  "id": "671bd5400786fe49",
+  "ids": [
+   "671bd5400786fe49",
+   "db8bf79ed255ee9c"
+  ],
+  "fuzzy": "gestionnaire middle office immobilier h f|bpce|paris",
+  "title": "Gestionnaire Middle Office Immobilier H/F",
+  "company": "Groupe BPCE",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006560823?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:46:39Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006560823?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 52 000 €",
+  "snippet": "Description de l'entreprise Palatine, filiale du groupe BPCE, est une banque à taille humaine au service des entreprises de taille intermédiaire (ETI) et de la gestion privée, en lien avec ses métiers spécialisés (ingénierie patrimoniale, juridique et fiscale, corporate finance, immobilier, international, salle des marchés). Présente sur le territoire national avec son réseau de centres d’affaires",
+  "initial": false
+ },
+ {
+  "id": "6c863e33c2217e5b",
+  "ids": [
+   "6c863e33c2217e5b"
+  ],
+  "fuzzy": "emtn secondary quant structuring f h|credit mutuel alliance federale|paris",
+  "title": "EMTN Secondary Quant & Structuring F/H",
+  "company": "Crédit Mutuel Alliance Fédérale group",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006560282?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:46:31Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006560282?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 85 000 €",
+  "snippet": "Qui sommes nous Le CIC Corporate & Institutional Banking (CIC CIB) est la Banque de Financement et d’Investissement de Crédit Mutuel Alliance Fédérale. Fort de plus de 1 400 collaborateurs, le CIC CIB est présent en France et à l’international, où il est reconnu pour son expertise en banque d’entreprise, marchés de capitaux et services d’actifs. Partenaire financier de premier plan, le CIC CIB acc",
+  "initial": false
+ },
+ {
+  "id": "c160b42b2536ebb6",
+  "ids": [
+   "c160b42b2536ebb6"
+  ],
+  "fuzzy": "gestionnaire middle office securities|banque richelieu|paris",
+  "title": "Gestionnaire Middle Office Securities",
+  "company": "Group Banque Richelieu",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006558886?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:46:08Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006558886?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 52 000 €",
+  "snippet": "Nous sommes un groupe bancaire familial à taille humaine, spécialisé dans la gestion de fortune et la gestion d’actifs, piloté depuis Paris par la holding Compagnie Financière Richelieu. Banque Richelieu regroupe aujourd’hui 5 entités, totalement tournées vers leurs clients : Banque Richelieu Monaco, Banque Richelieu France (Paris et Lyon), Banque Richelieu Switzerland, Richelieu Invest et Richeli",
+  "initial": false
+ },
+ {
+  "id": "58f1b370d30146e0",
+  "ids": [
+   "58f1b370d30146e0"
+  ],
+  "fuzzy": null,
+  "title": "Gestionnaire Middle Office",
+  "company": "ltd",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006551476?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:44:57Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006551476?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 52 000 €",
+  "snippet": "LTD, expert depuis plus de 30 ans, est un Cabinet de Recrutement et une Agence de Travail spécialisée en Tertiaire Hautes Compétences, Banque-Finance-Assurance, Fonctions Supports, et Ingénierie BTP Le poste : Ltd recrute pour un bel établissement Bancaire, gestion de fortune un(e) Gestionnaire Middle Office Vous rejoindrez le département Middle Office, en tant que Gestionnaire Middle Office Secur",
+  "initial": false
+ },
+ {
+  "id": "23bb8b960e9d753e",
+  "ids": [
+   "23bb8b960e9d753e"
+  ],
+  "fuzzy": "charge e middle office energie cdi|ohm energie|paris",
+  "title": "Chargé.e Middle Office / Energie - CDI",
+  "company": "Ohm Energie",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006551274?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:44:55Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006551274?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "42 000 – 70 000 €",
+  "snippet": "Ohm Energie est le 1er fournisseur d'énergie français et indépendant. En forte croissance depuis notre création en 2018, nous comptons aujourd’hui plus de 370 000 clients (professionnels et particuliers) pour un chiffre d'affaires de plus 400 millions d’euros (30% entre 2024 et 2025). Chaque jour, nos équipes oeuvrent pour : Proposer des offres compétitives et adaptées aux habitudes de consommatio",
+  "initial": false
+ },
+ {
+  "id": "502d5468a17263a0",
+  "ids": [
+   "502d5468a17263a0"
+  ],
+  "fuzzy": "paris fund controller private equity reporting|access capital partners|paris",
+  "title": "Paris Fund Controller - Private Equity & Reporting",
+  "company": "Access Capital Partners Group",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006548876?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:44:38Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006548876?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "45 000 – 60 000 €",
+  "snippet": "Contract type : Full-time contract Location : Paris Access Capital Partners (“Access”), is a leading independent European fund manager investing in Private Equity, Infrastructure and Private Debt assets in Europe. Access manages EUR12.5 billion on behalf of its international institutional clients and operates with a team of 90 professionals based in six offices: Paris, London, Brussels, Helsinki, ",
+  "initial": false
+ },
+ {
+  "id": "a9dd34695f5e8639",
+  "ids": [
+   "a9dd34695f5e8639"
+  ],
+  "fuzzy": "fund controller private equity|access capital partners|paris",
+  "title": "Fund Controller - Private Equity",
+  "company": "Access Capital Partners Group",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006546666?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:44:23Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006546666?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "45 000 – 60 000 €",
+  "snippet": "Contract type: Full-time contract Location: Paris The Role Reporting to the Middle Office Director, located in Paris, you will actively participate in the daily monitoring of the operations in the Access Capital Partners Funds, specifically in the following fields: Control and valuation of investments in the fund of funds buy-out space; Coordination with Fund Accountants, Transfer Agents and Depos",
+  "initial": false
+ },
+ {
+  "id": "e4210f0e7133405d",
+  "ids": [
+   "e4210f0e7133405d"
+  ],
+  "fuzzy": "cdi gestionnaire middle office h f h f|groupama asset management|paris",
+  "title": "CDI Gestionnaire Middle Office H/F H/F",
+  "company": "Groupama Asset Management",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006535722?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:43:08Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006535722?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 48 000 €",
+  "snippet": "Description du poste Intitulé du poste CDI Gestionnaire Middle Office H/F H/F Vos futures missions Vous êtes rattaché(e) au Responsable du pôle Middle-Office Positions et Valorisations. Garant(e) De La Tenue Des Positions Titres Et Espèces Ainsi Que De La Qualité De La Valorisation Des Portefeuilles, Vous Aurez Pour Missions De Réaliser les rapprochements titres et espèces avec les dépositaires, a",
+  "initial": false
+ },
+ {
+  "id": "ca42038947c779e0",
+  "ids": [
+   "ca42038947c779e0"
+  ],
+  "fuzzy": "consultant middle office sante h f|diot siaci|paris",
+  "title": "Consultant Middle Office Santé H/F",
+  "company": "Diot-Siaci",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006519477?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:41:02Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006519477?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "45 000 – 60 000 €",
+  "snippet": "Identifiant (email, de type exemple@exemple.fr) Diot-Siaci est un leader européen du conseil et du courtage en assurance et réassurance en France comme à l’international, avec plus de 8000 collaborateurs et un chiffre d'affaires de plus d’un milliard d’euros (2024). Notre Groupe propose des solutions sur mesure pour ses clients en assurances de personnes, de biens, de responsabilités et de conseil",
+  "initial": false
+ },
+ {
+  "id": "a2a0abf4ebc89358",
+  "ids": [
+   "a2a0abf4ebc89358"
+  ],
+  "fuzzy": "controleur middle office h f|afte|paris",
+  "title": "Contrôleur Middle Office H/F",
+  "company": "Afte",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006518507?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:40:51Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006518507?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "65 000 – 95 000 €",
+  "snippet": "Contrôleur Middle Office H/F Publié le Lundi 23 novembre 2026 | O/2027 | CDI | Air Liquide | Paris (75) Description de la société A world leader in gases, technologies and services for Industry and Health. Through the passion and diversity of its people, Air Liquide leverages energy and environment transition, changes in healthcare and digitization, and delivers greater value to all its stakeholde",
+  "initial": false
+ },
+ {
+  "id": "5e1bb6558951471d",
+  "ids": [
+   "5e1bb6558951471d"
+  ],
+  "fuzzy": "gestionnaire back office patrimoine h f|kara|paris",
+  "title": "Gestionnaire back-office Patrimoine H/F",
+  "company": "KARA SARL",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006504898?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:38:19Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006504898?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 45 000 €",
+  "snippet": "CDI 75016 Paris, Île-de-France Il y a 3 jours KARA Travail Temporaire et Placement recherche pour son client, cabinet d'expertise comptable spécialisé dans l’audit, l’expertise et la gestion du patrimoine et situé à Paris 16, un Gestionnaire back-office Patrimoine H/F en CDI. Le cabinet accompagne une clientèle exigeante composée principalement de dirigeants d'entreprise, de professions libérales ",
+  "initial": false
+ },
+ {
+  "id": "a92eccd45f9c5160",
+  "ids": [
+   "a92eccd45f9c5160"
+  ],
+  "fuzzy": "gestionnaire middle office bancaire h f|talents tech|paris",
+  "title": "Gestionnaire Middle Office Bancaire H/F",
+  "company": "Talents tech",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006504273?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:38:13Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006504273?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 €",
+  "snippet": "Talents Banque Assurance, cabinet de recrutement dédié aux métiers de la Banque au sein du Groupe Linking Talents vous accompagne dans la réalisation de vos projets professionnels en vous proposant des offres ciblées correspondant à votre profil et vos attentes. Nos consultants sont animés par le souhait d’une collaboration satisfaisante sur le long terme, gage d’un recrutement réussi. Gestionnair",
+  "initial": false
+ },
+ {
+  "id": "2034db790ee7ffd8",
+  "ids": [
+   "2034db790ee7ffd8"
+  ],
+  "fuzzy": "gestionnaire back middle office gestion privee h f|astoria finance|paris",
+  "title": "Gestionnaire Back & Middle Office - Gestion Privée H/F",
+  "company": "Astoria Finance",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006496028?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:36:49Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006496028?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 000 – 52 000 €",
+  "snippet": "Le Groupe Astoria est un acteur majeur de la gestion de patrimoine, du courtage et de la gestion privée, organisé autour de ses marques Astoria Finance, Astoria Courtage, Sapienta Gestion et INSINIA . Depuis 2002, nous accompagnons particuliers, familles et dirigeants d’entreprise avec une approche patrimoniale globale à 360° : préparation retraite, transmission, optimisation fiscale et stratégie ",
+  "initial": false
+ },
+ {
+  "id": "2f3a0680c2d70920",
+  "ids": [
+   "2f3a0680c2d70920"
+  ],
+  "fuzzy": "gestionnaire middle office finance de marche h f|exalt|paris",
+  "title": "Gestionnaire Middle Office - Finance de Marché H/F",
+  "company": "eXalt",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6006494689?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T14:36:35Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6006494689?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "60 000 – 90 000 €",
+  "snippet": "En tant que Gestionnaire Middle Office en CDI, vos missions sont : Suivi quotidien des transactions (actions, obligations, produits dérivés…) initiées par le Front Office. Vérification de la bonne exécution, conformité et cohérence des deals, Contrôler les opérations sur desks, Contrôler la modélisation du produit sur les termsheets, Effectuer 2 niveaux de contrôle sur les opérations structurées, ",
+  "initial": false
+ },
+ {
+  "id": "a6db397769260c03",
+  "ids": [
+   "a6db397769260c03"
+  ],
+  "fuzzy": "gestionnaire back middle office f h|exalt fi|paris",
+  "title": "Gestionnaire Back / Middle Office F/H",
+  "company": "eXalt Fi",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6005738332?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T04:59:15Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6005738332?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "38 000 – 38 000 €",
+  "snippet": "En tant que Gestionnaire Back / Middle Office en CDI, vos missions sont : Suivi quotidien des transactions (actions, obligations, produits dérivés) initiées par le Front Office. Vérification de la bonne exécution, conformité et cohérence des deals, Contrôler les opérations sur desks, Contrôler la modélisation du produit sur les termsheets, Effectuer 2 niveaux de contrôle sur les opérations structu",
+  "initial": false
+ },
+ {
+  "id": "ee7fcd92747517a2",
+  "ids": [
+   "ee7fcd92747517a2"
+  ],
+  "fuzzy": "middle office nav control f h|robert walters|paris",
+  "title": "Middle Office NAV Control F/H",
+  "company": "Robert Walters France",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6005734237?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T04:58:34Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6005734237?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "50 000 – 55 000 €",
+  "snippet": "Rejoignez le middle office d'une société de gestion d'actifs de premier plan, filiale d'un grand groupe français d'assurance mutualiste. Au cœur du dispositif de contrôle, vous pré-contrôlez les valeurs liquidatives, assurez les rapprochements titres et espèces et traitez les opérations sur titres, en lien étroit avec la Gestion, les Opérations, les dépositaires et les valorisateurs. Rattaché(e) a",
+  "initial": false
+ },
+ {
+  "id": "ec7473f1c638651c",
+  "ids": [
+   "ec7473f1c638651c"
+  ],
+  "fuzzy": "gestionnaire middle office h f|covea finance|paris",
+  "title": "Gestionnaire Middle-Office H/F",
+  "company": "Covea Finance",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/land/ad/6005711739?se=gtNvnGX58RGckOerGs4_Gw&utm_medium=api&utm_source=d0504545&v=7092632CBBC3A694E1DF9C3BFBA0430B69AC665A",
+  "published": "2026-12-16T04:46:20Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/land/ad/6005711739?se=gtNvnGX58RGckOerGs4_Gw&utm_medium=api&utm_source=d0504545&v=7092632CBBC3A694E1DF9C3BFBA0430B69AC665A"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Sa philosophie de gestion se singularise par une approche raisonnée du rapport rendement/risque au cours d'un processus d'investissement qui érige la collégialité en principe à tous les niveaux de décision. Un savoir-faire reconnu qui s'appuie sur la diversité des parcours de ses collaborateurs. A travers sa politique RH, Covéa Finance prône l'égalité des chances et l'acquisition de nouvelles comp",
+  "initial": false
+ },
+ {
+  "id": "dfb57c296cf92ac0",
+  "ids": [
+   "dfb57c296cf92ac0"
+  ],
+  "fuzzy": "conseiller clientele digitale h f|finaia|13eme",
+  "title": "Conseiller Clientèle Digitale H/F",
+  "company": "Finaïa",
+  "location": "13ème Arrondissement, Paris",
+  "url": "https://www.adzuna.fr/details/6004762315?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-15T08:26:31Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6004762315?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "36 000 – 39 000 €",
+  "snippet": "Suite à une évolution interne au sein d'une agence digitale, notre client, une banque régionale mutualiste, recherche un Conseiller Clientèle Particuliers H/F à Paris (75013) pour prendre en charge un portefeuille de clients et à les accompagner dans l'ensemble de leurs projets bancaires. À ce titre, vos missions seront les suivantes : - Gérer et développer un portefeuille de clients particuliers,",
+  "initial": false
+ },
+ {
+  "id": "5adc102a8e762dd4",
+  "ids": [
+   "5adc102a8e762dd4"
+  ],
+  "fuzzy": "commercial insights finance analyst|universal music|kings",
+  "title": "Commercial Insights & Finance Analyst",
+  "company": "Universal Music",
+  "location": "Kings Cross, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6006158550?se=_icUoGX58RGECdN3DPbOhw&utm_medium=api&utm_source=d0504545&v=D74F1B32417A99BA532C0BB656DC992495EC3F81",
+  "published": "2026-12-16T10:22:12Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/6006158550?se=_icUoGX58RGECdN3DPbOhw&utm_medium=api&utm_source=d0504545&v=D74F1B32417A99BA532C0BB656DC992495EC3F81"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "44 319 – 44 319 £",
+  "snippet": "About UMR Universal Music Recordings (UMR) is the label responsible for ensuring the continued success of Universal Music Group’s world class catalogue of recordings. We work with some of the most successful, innovative, timeless, and respected artists of all time, continuing to grow their audiences across multiple entry points and platforms and keep the world listening. From Lana Del Rey to Amy W",
+  "initial": false
+ },
+ {
+  "id": "faf2ed75ad65dd70",
+  "ids": [
+   "faf2ed75ad65dd70"
+  ],
+  "fuzzy": "sales trader fixed term contract 12 months northern trust|northern trust|london",
+  "title": "Sales Trader - Fixed Term Contract (12 Months) - Northern Trust",
+  "company": "Northern Trust",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005651211?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T01:31:01Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6005651211?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "39 274 – 39 274 £",
+  "snippet": "About Northern Trust As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world's most successful individuals, families, corporations and institutions. Since 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they refl",
+  "initial": false
+ },
+ {
+  "id": "5fdf1874adb30484",
+  "ids": [
+   "5fdf1874adb30484"
+  ],
+  "fuzzy": "marine liability client executive broker|marsh mclennan|london",
+  "title": "Marine Liability Client Executive/Broker",
+  "company": "Marsh McLennan",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6006133541?se=-jJSoWX58RGCJbW9L0JaQQ&utm_medium=api&utm_source=d0504545&v=4FE91874CDF7B43EFB28FE805CB493C295B0F13F",
+  "published": "2026-12-16T10:08:56Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/6006133541?se=-jJSoWX58RGCJbW9L0JaQQ&utm_medium=api&utm_source=d0504545&v=4FE91874CDF7B43EFB28FE805CB493C295B0F13F"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "50 616 – 50 616 £",
+  "snippet": "Company: Marsh Description: Marine Liability Client Executive/Broker Marsh (NYSE: MRSH) is a global leader in risk, reinsurance and capital, people and investments, and management consulting, advising clients in 130 countries. With annual revenue of over $27 billion and more than 95,000 colleagues, Marsh helps build the confidence to thrive through the power of perspective. For more information, v",
+  "initial": false
+ },
+ {
+  "id": "91b6252929704ccd",
+  "ids": [
+   "91b6252929704ccd"
+  ],
+  "fuzzy": "finex cyber insurance broker international|wtw|fenchurch",
+  "title": "FINEX Cyber Insurance Broker - International",
+  "company": "WTW",
+  "location": "Fenchurch St, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6006131681?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T10:05:56Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6006131681?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "41 017 – 41 017 £",
+  "snippet": "Description Are you passionate about insurance, building relationships and delivering solutions that make a difference? At WTW, we're looking for talented individuals to join our International Cyber Insurance team, supporting clients and colleagues in navigating an increasingly complex and evolving risk landscape. Whether your experience is in cyber insurance broking, client servicing, insurance p",
+  "initial": false
+ },
+ {
+  "id": "ac342c67c1a7af84",
+  "ids": [
+   "ac342c67c1a7af84"
+  ],
+  "fuzzy": "terrorism broker|wtw|fenchurch",
+  "title": "Terrorism Broker",
+  "company": "WTW",
+  "location": "Fenchurch St, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6004879885?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-15T10:13:52Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6004879885?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "34 937 – 34 937 £",
+  "snippet": "Description Join our Terrorism & Political Violence team as a Terrorism Broker, supporting broking activity across all lines of coverage. You will assist with placement activity, coordinate key deadlines with internal and external colleagues and clients, and use your expertise to help deliver strong results for the team. This is an exciting opportunity to join a growing organisation with strong po",
+  "initial": false
+ },
+ {
+  "id": "99396890fa238fb1",
+  "ids": [
+   "99396890fa238fb1"
+  ],
+  "fuzzy": "pan asian equity sales|daiwa capital markets america|new",
+  "title": "Pan-Asian Equity Sales",
+  "company": "DAIWA CAPITAL MARKETS AMERICA INC",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/land/ad/6005754401?se=Yk3mqGX58RGECdN3DPbOhw&utm_medium=api&utm_source=d0504545&v=8FFB95B32DAC5C0657B0360EF8ADC38198C66558",
+  "published": "2026-12-15T23:02:43Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/land/ad/6005754401?se=Yk3mqGX58RGECdN3DPbOhw&utm_medium=api&utm_source=d0504545&v=8FFB95B32DAC5C0657B0360EF8ADC38198C66558"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "158 716 – 158 716 $",
+  "snippet": "Job Description Job Description About Daiwa Capital Markets America Inc.: Incorporated in 1964, Daiwa Capital Markets America Inc. (“DCMA”) is a New York-based registered securities broker-dealer, a futures commission merchant, a primary dealer of U.S. Treasury securities, and a member of the New York Stock Exchange and other major U.S. exchanges. Our main focus is on the sales and trading of Japa",
+  "initial": false
+ },
+ {
+  "id": "e95751b0272b3d7f",
+  "ids": [
+   "e95751b0272b3d7f"
+  ],
+  "fuzzy": "founding freight broker|practical|new",
+  "title": "Founding Freight Broker",
+  "company": "Practical",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/land/ad/6005688957?se=xBS6pmX58RGckOerGs4_Gw&utm_medium=api&utm_source=d0504545&v=463639AD247DC4C7146D77C766FF6859457A40EC",
+  "published": "2026-12-15T22:26:17Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/land/ad/6005688957?se=xBS6pmX58RGckOerGs4_Gw&utm_medium=api&utm_source=d0504545&v=463639AD247DC4C7146D77C766FF6859457A40EC"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "88 307 – 88 307 $",
+  "snippet": "Job Description Job Description About Practical Practical is building a better freight company for American industry. We provide a higher quality, full stack truck brokerage service for manufacturers that runs on our own AI-native operating system. So our brokers spend time with customers instead of managing loads, and our service improves as we grow. We already have customers, are moving freight,",
+  "initial": false
+ },
+ {
+  "id": "ea9fdf9ae8d5fa65",
+  "ids": [
+   "ea9fdf9ae8d5fa65"
+  ],
+  "fuzzy": "asset wealth management debt capital markets analyst new york|goldman sachs|new",
+  "title": "Asset & Wealth Management, Debt Capital Markets, Analyst - New York",
+  "company": "Goldman Sachs",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/6005698346?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-15T22:37:42Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/6005698346?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "126 473 – 126 473 $",
+  "snippet": "Job-ID: 189792 Category: Analyst Location: New York, NY, United States Posted: 2026-12-02 Asset & Wealth Management, Real Estate Debt Capital Markets, Analyst – New York The Goldman Sachs Asset and Wealth Management Division (\"AWM\") invests in corporate equity and debt, real estate equity and debt, growth equity and infrastructure worldwide. Consisting of over 900 professionals in 25 offices in 15",
+  "initial": false
+ },
+ {
+  "id": "0f3eeb8ca76935e0",
+  "ids": [
+   "0f3eeb8ca76935e0"
+  ],
+  "fuzzy": "asia pacific equity derivatives execution trader|manulife financial corporation|singapore",
+  "title": "Asia Pacific Equity & Derivatives Execution Trader",
+  "company": "Manulife Financial Corporation",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006165930?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T18:25:41Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006165930?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "960 – 1 680 S$",
+  "snippet": "Manulife is seeking an Associate/Analyst, Trader (Equity) to execute equity and equity derivative trades across Asia Pacific markets. The role focuses on efficient, consistent execution, managing market impact and risk, and working closely with Portfolio Managers to support investment strategies. You will monitor market conditions and liquidity, engage brokers, communicate updates to stakeholders,",
+  "initial": false
+ },
+ {
+  "id": "5f3432012d67a142",
+  "ids": [
+   "5f3432012d67a142"
+  ],
+  "fuzzy": "associate analyst trader equity|manulife financial corporation|singapore",
+  "title": "Associate/ Analyst, Trader (Equity)",
+  "company": "Manulife Financial Corporation",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006159640?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T18:22:55Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006159640?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "960 – 1 680 S$",
+  "snippet": "Join our investment team as an Associate/ Analyst, Trader (Equity), where you will play a key role in executing equity and equity derivative trades across Asia Pacific markets. You will contribute to our investment objectives by ensuring efficient trade execution, managing market impact and risk, and working closely with Portfolio Managers to support investment strategies. This opportunity offers ",
+  "initial": false
+ },
+ {
+  "id": "ab48492d3bfdb10c",
+  "ids": [
+   "ab48492d3bfdb10c"
+  ],
+  "fuzzy": "associate analyst trader equity|manulife|singapore",
+  "title": "Associate/ Analyst, Trader (Equity)",
+  "company": "Manulife",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006004081?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T15:15:48Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006004081?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Join our investment team as an Associate/ Analyst, Trader (Equity), where you will play a key role in executing equity and equity derivative trades across Asia Pacific markets. You will contribute to our investment objectives by ensuring efficient trade execution, managing market impact and risk, and working closely with Portfolio Managers to support investment strategies. This opportunity offers ",
+  "initial": false
+ },
+ {
+  "id": "cf51a9ae1febc839",
+  "ids": [
+   "cf51a9ae1febc839"
+  ],
+  "fuzzy": "derivative operations analyst|stonex|singapore",
+  "title": "Derivative Operations Analyst",
+  "company": "StoneX",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006000504?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T15:13:26Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006000504?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "",
+  "snippet": "Class: Full-time AND Permanent Legal Entity: StoneX Financial Pte Ltd Report to: Client Management Team Lead, Singapore Company Overview: Connecting clients to markets – and talent to opportunity. With 5,4 0 0 employees and over 80,000 institutional, commercial, and payment s clients, we operate from more than 8 0 offices spread across six continents. As a Fortune 100, Nasdaq-listed provider, we c",
+  "initial": false
+ },
+ {
+  "id": "9f1b5b136d63bf3b",
+  "ids": [
+   "9f1b5b136d63bf3b"
+  ],
+  "fuzzy": "lng market analyst asia trading origination|repsol|singapore",
+  "title": "LNG Market Analyst | Asia Trading & Origination",
+  "company": "Repsol",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006159704?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T18:22:56Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006159704?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "1 080 – 1 800 S$",
+  "snippet": "Repsol is seeking an early-career LNG trading professional for its Global LNG Trading & Origination team in Singapore. You will monitor Asian and global markets, identify commercial opportunities, assess spot and term LNG transactions, and support execution and portfolio optimization. The role calls for a relevant bachelor’s degree, 1–4 years of related experience, advanced Excel skills and strong",
+  "initial": false
+ },
+ {
+  "id": "d0db2de959e5c527",
+  "ids": [
+   "d0db2de959e5c527"
+  ],
+  "fuzzy": "singapore asia equity sales strategist|macquarie|singapore",
+  "title": "Singapore & Asia Equity Sales Strategist",
+  "company": "Macquarie",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6006162345?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-16T18:24:09Z",
+  "first_seen": "2026-12-16T15:30:59Z",
+  "last_seen": "2026-12-16T15:30:59Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6006162345?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "1 200 – 2 160 S$",
+  "snippet": "Macquarie is seeking an equity sales professional to join its Singaporean Equity Sales team, covering public equity funds in Singapore and across Asia while serving institutional investors globally. You will share research and market insights with fund managers to encourage trading through the firm. The role also involves writing sales notes, developing analytical products, promoting Macquarie's r",
+  "initial": false
+ },
+ {
   "id": "a18d155b5121d506",
   "ids": [
    "a18d155b5121d506"
@@ -41,7 +1092,7 @@
   "url": "https://www.adzuna.fr/land/ad/6005535636?se=tDxIg-j48RG5bK-i6wAoLA&utm_medium=api&utm_source=d0504545&v=1D3CC1FAC9386BF27DD7FF5A8A48D6CE09E36359",
   "published": "2026-12-16T00:54:23Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +1122,7 @@
   "url": "https://www.adzuna.fr/details/6005183327?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T16:11:19Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -101,7 +1152,7 @@
   "url": "https://www.adzuna.fr/details/6004742181?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T08:04:49Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -281,7 +1332,7 @@
   "url": "https://www.adzuna.fr/details/6004154992?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T23:25:53Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -311,7 +1362,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6004999097?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T12:29:27Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -341,7 +1392,7 @@
   "url": "https://www.adzuna.de/details/6004791099?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T08:51:07Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -371,7 +1422,7 @@
   "url": "https://www.adzuna.de/details/6003355061?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T09:06:16Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -401,7 +1452,7 @@
   "url": "https://www.adzuna.sg/details/6005443002?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T06:27:06Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -461,7 +1512,7 @@
   "url": "https://www.adzuna.fr/details/6003379160?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T09:21:17Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -491,7 +1542,7 @@
   "url": "https://www.adzuna.fr/details/6002715231?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T17:50:47Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -521,7 +1572,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6003833690?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T14:26:23Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -551,7 +1602,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6003835402?se=SHuj5QP48RG6D96C5TkZQA&utm_medium=api&utm_source=d0504545&v=EDD954FFE48137D3773C9F5BF32C142B6B5FE63D",
   "published": "2026-12-14T14:33:14Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -581,7 +1632,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6003665666?se=SHuj5QP48RG6D96C5TkZQA&utm_medium=api&utm_source=d0504545&v=4F50B7AC758AB4937DBC063296DC0F1765AAB33E",
   "published": "2026-12-14T12:33:39Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -611,7 +1662,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6002344341?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T10:26:40Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -641,7 +1692,7 @@
   "url": "https://www.adzuna.sg/details/6003386520?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T16:22:34Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -671,7 +1722,7 @@
   "url": "https://www.adzuna.sg/details/6003390863?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T16:23:24Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -701,7 +1752,7 @@
   "url": "https://www.adzuna.sg/details/6003386322?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-14T16:22:32Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -731,7 +1782,7 @@
   "url": "https://www.adzuna.sg/land/ad/6003221573?se=eAMa8wP48RGZ-NEqdcbBeg&utm_medium=api&utm_source=d0504545&v=8CE776B5CED1AA267DCF573482498B085EB314A8",
   "published": "2026-12-14T13:18:33Z",
   "first_seen": "2026-12-14T21:18:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -761,7 +1812,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6002351990?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T10:28:02Z",
   "first_seen": "2026-12-14T01:11:07Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -791,7 +1842,7 @@
   "url": "https://www.adzuna.com/details/6002463477?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T06:54:56Z",
   "first_seen": "2026-12-14T01:11:07Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -821,7 +1872,7 @@
   "url": "https://www.adzuna.com/details/6002544656?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T08:15:52Z",
   "first_seen": "2026-12-14T01:11:07Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1001,7 +2052,7 @@
   "url": "https://www.adzuna.sg/details/6002248642?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T16:15:23Z",
   "first_seen": "2026-12-13T08:46:58Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1031,7 +2082,7 @@
   "url": "https://www.adzuna.sg/details/6002247915?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T16:12:51Z",
   "first_seen": "2026-12-13T08:46:58Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1061,7 +2112,7 @@
   "url": "https://www.adzuna.sg/details/6002244839?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T16:06:36Z",
   "first_seen": "2026-12-13T08:46:58Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1121,7 +2172,7 @@
   "url": "https://www.adzuna.sg/details/6002250453?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-13T16:24:06Z",
   "first_seen": "2026-12-13T08:46:58Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2136,7 +3187,8 @@
   "id": "c4336a65c44a87f0",
   "ids": [
    "c4336a65c44a87f0",
-   "983b345e6ff31bcd"
+   "983b345e6ff31bcd",
+   "2b7bd2eaed07b3f1"
   ],
   "fuzzy": "equities derivatives trade support specialist|bank of america|paris",
   "title": "Equities Derivatives Trade Support Specialist",
@@ -2145,7 +3197,7 @@
   "url": "https://www.adzuna.fr/details/5998130693?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-10T17:55:33Z",
   "first_seen": "2026-12-11T01:44:21Z",
-  "last_seen": "2026-12-14T21:18:47Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2159,7 +3211,7 @@
   "to_check": false,
   "priority": false,
   "contract": "",
-  "salary": "",
+  "salary": "55 000 – 95 000 €",
   "snippet": "Job Description: Job Title: Equities Derivatives Trade Support Specialist Corporate Title: Up to Assistant Vice President Location: Paris Company Overview: At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. Responsible Growth is how we run our company and how we deliver for our clients, teammates, communities and shareho",
   "initial": false
  },
@@ -3914,7 +4966,8 @@
  {
   "id": "3f13168bc16a2ea9",
   "ids": [
-   "3f13168bc16a2ea9"
+   "3f13168bc16a2ea9",
+   "1602bb44dc380a05"
   ],
   "fuzzy": "gestionnaire middle office bancaire h f|talents banque assurance|paris",
   "title": "Gestionnaire Middle Office Bancaire H/F",
@@ -3923,7 +4976,7 @@
   "url": "https://www.adzuna.fr/details/5993297349?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-07T12:48:26Z",
   "first_seen": "2026-12-07T15:52:00Z",
-  "last_seen": "2026-12-07T15:52:00Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6741,7 +7794,8 @@
  {
   "id": "25daa7426e435123",
   "ids": [
-   "25daa7426e435123"
+   "25daa7426e435123",
+   "f415a93318f92ed8"
   ],
   "fuzzy": "gestionnaire middle office f h|u consulting|paris",
   "title": "Gestionnaire middle-office F/H",
@@ -6750,7 +7804,7 @@
   "url": "https://www.adzuna.fr/details/5986302796?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-02T14:21:28Z",
   "first_seen": "2026-12-03T05:21:56Z",
-  "last_seen": "2026-12-05T21:57:51Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7537,7 +8591,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5985419456?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-01T23:23:40Z",
   "first_seen": "2026-12-02T04:47:16Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -13094,7 +14148,8 @@
    "9ae2428d01943078",
    "c77d6791892ecd44",
    "7097b5e096cd6d93",
-   "4fd15231ac03125b"
+   "4fd15231ac03125b",
+   "03a3dee58b409823"
   ],
   "fuzzy": "real estate broker|turing|new",
   "title": "Real Estate Broker",
@@ -13103,7 +14158,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-11T21:08:43Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -14986,7 +16041,7 @@
   "url": "https://www.adzuna.fr/land/ad/5965016000?se=CkHW5R_g8RGyRaTp6879Ag&utm_medium=api&utm_source=d0504545&v=69F59DB3C5A89B186220291FE3E1FB4DFA4BF62C",
   "published": "2026-11-13T23:51:38Z",
   "first_seen": "2026-11-14T11:38:47Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -16308,7 +17363,8 @@
   "id": "8301029f50050788",
   "ids": [
    "8301029f50050788",
-   "e1548144d551ed3d"
+   "e1548144d551ed3d",
+   "c4b544697c43eec8"
   ],
   "fuzzy": "fp a commercial france|affinity petcare|paris",
   "title": "FP&A Commercial - France",
@@ -16317,7 +17373,7 @@
   "url": "https://www.adzuna.fr/details/5961896427?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-11T17:56:43Z",
   "first_seen": "2026-11-11T19:45:38Z",
-  "last_seen": "2026-11-14T18:21:21Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17703,7 +18759,8 @@
  {
   "id": "1f5bfbb4a8638d16",
   "ids": [
-   "1f5bfbb4a8638d16"
+   "1f5bfbb4a8638d16",
+   "591fc52b6172f4c0"
   ],
   "fuzzy": "support forex fixed income h f|meritis|paris",
   "title": "Support Forex & Fixed Income H/F",
@@ -17712,7 +18769,7 @@
   "url": "https://www.adzuna.fr/details/5953864937?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-05T06:21:02Z",
   "first_seen": "2026-11-08T11:24:46Z",
-  "last_seen": "2026-11-08T17:59:34Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17726,7 +18783,7 @@
   "to_check": false,
   "priority": false,
   "contract": "",
-  "salary": "",
+  "salary": "42 000 – 56 000 €",
   "snippet": "Rejoignez une équipe transverse de support fonctionnel composée de 6 personnes, au coeur des activités de trading électronique sur les produits FOREX et FIXED INCOME. Basée à Paris, notre équipe intervient sur plusieurs applications critiques utilisées quotidiennement par les traders, sales et middle officers. En tant que Support Technico-Fonctionnel, vous jouez un rôle central dans le bon fonctio",
   "initial": false
  },
@@ -17949,7 +19006,8 @@
   "ids": [
    "f205e3f02e0bee0e",
    "5ad94d834c815cc6",
-   "a0f21af3995230da"
+   "a0f21af3995230da",
+   "95dea3b9290245df"
   ],
   "fuzzy": "business analyst front office f h x|synechron|paris",
   "title": "Business analyst - Front Office - (F/H/X)",
@@ -17958,7 +19016,7 @@
   "url": "https://www.adzuna.fr/details/5957255627?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-07T18:28:13Z",
   "first_seen": "2026-11-07T20:59:57Z",
-  "last_seen": "2026-11-11T19:45:38Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18040,7 +19098,8 @@
  {
   "id": "bb03cd7066a2852e",
   "ids": [
-   "bb03cd7066a2852e"
+   "bb03cd7066a2852e",
+   "d1a7cd89c39d6421"
   ],
   "fuzzy": "ba market risk pnl|digistrat consulting|paris",
   "title": "BA market Risk & PNL",
@@ -18049,7 +19108,7 @@
   "url": "https://www.adzuna.fr/details/5955298659?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-06T06:35:37Z",
   "first_seen": "2026-11-07T20:59:57Z",
-  "last_seen": "2026-11-07T20:59:57Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18645,7 +19704,8 @@
  {
   "id": "8ad103b33c3b431b",
   "ids": [
-   "8ad103b33c3b431b"
+   "8ad103b33c3b431b",
+   "9cb72ea43beb01a7"
   ],
   "fuzzy": "fixed income division analyst em sales paris|morgan stanley|paris",
   "title": "Fixed Income Division – Analyst, EM Sales (Paris)",
@@ -18654,7 +19714,7 @@
   "url": "https://www.adzuna.fr/details/5955818316?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-06T17:40:38Z",
   "first_seen": "2026-11-06T19:35:37Z",
-  "last_seen": "2026-11-09T23:03:40Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18668,7 +19728,7 @@
   "to_check": false,
   "priority": false,
   "contract": "",
-  "salary": "",
+  "salary": "60 000 – 90 000 €",
   "snippet": "EM Sales – Analyst/Associate Department Overview The Fixed Income Division (FID) is comprised of Interest Rate and Currency Products, Credit Products, Securitized Products, and Municipal Securities. Professionals in the Division assess and actively manage risk, trade securities, and structure as well as execute innovative transactions in the fast-paced and constantly changing global markets. The C",
   "initial": false
  },
@@ -20726,7 +21786,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5952073800?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-03T18:46:47Z",
   "first_seen": "2026-11-03T19:40:26Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -21411,7 +22471,8 @@
  {
   "id": "5b89a329d95bd292",
   "ids": [
-   "5b89a329d95bd292"
+   "5b89a329d95bd292",
+   "1a393a38503ede16"
   ],
   "fuzzy": "private equity fund controller|davigold|paris",
   "title": "Private Equity Fund Controller",
@@ -21420,7 +22481,7 @@
   "url": "https://www.adzuna.fr/details/5949632513?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-01T19:01:45Z",
   "first_seen": "2026-11-02T22:24:26Z",
-  "last_seen": "2026-11-02T22:24:26Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
@@ -22115,7 +23176,7 @@
   "url": "https://www.adzuna.sg/details/5950317447?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-02T15:11:21Z",
   "first_seen": "2026-11-02T12:42:07Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-16T15:30:59Z",
   "sources": [
    {
     "source": "adzuna",
