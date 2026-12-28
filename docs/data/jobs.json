@@ -1,5 +1,95 @@
 [
  {
+  "id": "0409160ea5f8cdcc",
+  "ids": [
+   "0409160ea5f8cdcc"
+  ],
+  "fuzzy": "consultant e middle office titrisation h f|quanteam|paris",
+  "title": "Consultant(e) Middle office Titrisation H/F",
+  "company": "Quanteam",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6023283656?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T08:14:40Z",
+  "first_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T13:30:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6023283656?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "",
+  "snippet": "p(vc_row padding_top_multiplier=\"\" padding_bottom_multiplier=\"\")(vc_column)(wwp_vc_breadcrumbs_static theme=\"0\")(wwp_vc_breadcrumbs_static_item item_title=\"Offres d39;emploi\" active_state=\"0\" next_page=\"0\" item_link=\"url:%2Foffres-demploi%2F|title:Offres%20d%E2%80%99emploi\")(wwp_vc_breadcrumbs_static_item item_title=\"Consultant(e) Middle office Titrisation\" active_state=\"1\")(/wwp_vc_breadcrumbs_st",
+  "initial": false
+ },
+ {
+  "id": "819e4272ca60ce18",
+  "ids": [
+   "819e4272ca60ce18"
+  ],
+  "fuzzy": "gestionnaire back middle office fiscalite finance accounting operation consulting|finance accounting operation consulting|paris",
+  "title": "Gestionnaire Back/Middle Office Fiscalité - Finance & Accounting Operation Consulting",
+  "company": "Finance & Accounting Operation Consulting",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6023283638?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T08:14:40Z",
+  "first_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T13:30:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6023283638?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "",
+  "snippet": "Avez-vous envie de travailler au sein d'un cabinet de conseil qui prend en compte vos ambitions en répondant à votre besoin d'évolution et de flexibilité ? Fao Consulting est un cabinet de conseil implanté depuis plus de 10 ans en France et à l'international, référencé sur des grands comptes, consolidant sa croissance par la présence d'équipes IT et métiers. Au cœur de notre développement, nous ac",
+  "initial": false
+ },
+ {
+  "id": "3f7ff46c9fd73c07",
+  "ids": [
+   "3f7ff46c9fd73c07"
+  ],
+  "fuzzy": "market analyst m f d full time|martec|frankfurt",
+  "title": "MARKET ANALYST (M/F/D) FULL TIME",
+  "company": "Martec",
+  "location": "Frankfurt am Main, Hessen",
+  "url": "https://www.adzuna.de/details/6023303744?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T08:39:18Z",
+  "first_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T13:30:43Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.de/details/6023303744?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Martec GmbH Martec Group (www.martecgroup.com) is an international market research and consulting firm with offices in Detroit, Chicago, Shanghai, Beijing and Frankfurt. With 40 years in operation the company group has carried out 7,000 projects worldwide and employs over 90 staff with one shared passion: Extraordinary Business Intelligence. We conduct market and competitive studies as well as acq",
+  "initial": false
+ },
+ {
   "id": "64861dd20fb80edc",
   "ids": [
    "64861dd20fb80edc"
@@ -11,7 +101,7 @@
   "url": "https://www.adzuna.com/details/6022837954?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T10:06:00Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +131,7 @@
   "url": "https://www.adzuna.com/details/6022724682?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:42Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +161,7 @@
   "url": "https://www.adzuna.com/details/6022724167?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:23Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -101,7 +191,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022572055?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:54:18Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -131,7 +221,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022358009?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:30:42Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +251,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021949040?se=TgqWSG8B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=d0504545&v=6F4CBF1EFCD9780C6A240A05D4F5129EEE7CFC1E",
   "published": "2026-12-26T16:18:15Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -221,7 +311,7 @@
   "url": "https://www.adzuna.sg/details/6022047912?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:55:16Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -282,7 +372,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702670?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:14:12Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -312,7 +402,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6020901108?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T15:12:42Z",
   "first_seen": "2026-12-25T18:53:41Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -342,7 +432,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6020839189?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T13:29:06Z",
   "first_seen": "2026-12-25T18:53:41Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -462,7 +552,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020660372?se=FIZnEVgA8hGAnKXfLxkU5g&utm_medium=api&utm_source=d0504545&v=D3CF6F880ABBCF449DD7B22B6FA9743EEDB755EB",
   "published": "2026-12-25T10:15:29Z",
   "first_seen": "2026-12-25T11:41:16Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -702,7 +792,7 @@
   "url": "https://www.adzuna.sg/details/6020121821?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T01:55:23Z",
   "first_seen": "2026-12-24T19:02:53Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2087,7 +2177,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016099222?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=E0E6CDA03B9D3F4684625A4597197BA8F20B500F",
   "published": "2026-12-21T17:41:20Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3868,7 +3958,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6008858573?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-17T22:48:02Z",
   "first_seen": "2026-12-18T10:41:40Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -8956,7 +9046,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:26:10Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17146,7 +17236,7 @@
   "url": "https://www.adzuna.fr/details/5974086865?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-21T14:12:15Z",
   "first_seen": "2026-11-21T20:10:36Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17513,7 +17603,7 @@
   "url": "https://www.adzuna.com/details/5972743690?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T05:31:12Z",
   "first_seen": "2026-11-21T12:51:45Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18666,7 +18756,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5971454136?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-19T09:55:44Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18697,7 +18787,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5970804249?se=jP5tXB7k8RGqpYMlVPDmyA&utm_medium=api&utm_source=d0504545&v=8B6826EFC1C7A0F08621BF113531D8303CE443CD",
   "published": "2026-11-18T21:58:16Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T13:30:43Z",
   "sources": [
    {
     "source": "adzuna",
