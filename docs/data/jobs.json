@@ -1,5 +1,65 @@
 [
  {
+  "id": "5f24e0e8edcd7efa",
+  "ids": [
+   "5f24e0e8edcd7efa"
+  ],
+  "fuzzy": "assistant middle office gestion privee h f paris f h|fab|paris",
+  "title": "Assistant Middle-Office Gestion Privée H/F Paris F/H",
+  "company": "FAB GROUP",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6023618758?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T14:32:20Z",
+  "first_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-28T23:52:48Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6023618758?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "35 000 – 45 000 €",
+  "snippet": "Vos missions seront: -D'établir la préparation et le suivi des dossiers de placements financiers et immobiliers. -D'entretenir les relations avec les partenaires (compagnies d'assurance, banques, sociétés de gestion) -La tenue réglementaire des dossiers clients dans le respect des procédures internes. -La mise à disposition des Services bancaires Quotidiens à la clientèle Gestion Privée (gestion e",
+  "initial": false
+ },
+ {
+  "id": "771bed5dfc87c117",
+  "ids": [
+   "771bed5dfc87c117"
+  ],
+  "fuzzy": "graduate finance broker programme|vecta|farringdon",
+  "title": "Graduate Finance Broker Programme",
+  "company": "Vecta",
+  "location": "Farringdon, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6023738036?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T17:37:21Z",
+  "first_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-28T23:52:48Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6023738036?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "40 000 – 50 000 £",
+  "snippet": "Company: Top Commercial Finance Brokerage Firm Role: Graduate Finance Broker Programme Location: London (5 days in office) Base Salary: £40,000 - £50,000 basic (depending on experience/performance) Commission: High uncapped commission after programme completion Start Date: March 2027 Overview A standout opportunity to launch a high-performance sales career in commercial finance in our client's bra",
+  "initial": false
+ },
+ {
   "id": "0409160ea5f8cdcc",
   "ids": [
    "0409160ea5f8cdcc"
@@ -11,7 +71,7 @@
   "url": "https://www.adzuna.fr/details/6023283656?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T08:14:40Z",
   "first_seen": "2026-12-28T13:30:43Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +101,7 @@
   "url": "https://www.adzuna.fr/details/6023283638?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T08:14:40Z",
   "first_seen": "2026-12-28T13:30:43Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +131,7 @@
   "url": "https://www.adzuna.de/details/6023303744?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T08:39:18Z",
   "first_seen": "2026-12-28T13:30:43Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -101,7 +161,7 @@
   "url": "https://www.adzuna.com/details/6022837954?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T10:06:00Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -131,7 +191,7 @@
   "url": "https://www.adzuna.com/details/6022724682?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:42Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +221,7 @@
   "url": "https://www.adzuna.com/details/6022724167?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:23Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -191,7 +251,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022572055?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:54:18Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -221,7 +281,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022358009?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:30:42Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -251,7 +311,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021949040?se=TgqWSG8B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=d0504545&v=6F4CBF1EFCD9780C6A240A05D4F5129EEE7CFC1E",
   "published": "2026-12-26T16:18:15Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -311,7 +371,7 @@
   "url": "https://www.adzuna.sg/details/6022047912?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:55:16Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -372,7 +432,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702670?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:14:12Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -402,7 +462,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6020901108?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T15:12:42Z",
   "first_seen": "2026-12-25T18:53:41Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -432,7 +492,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6020839189?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T13:29:06Z",
   "first_seen": "2026-12-25T18:53:41Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -552,7 +612,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020660372?se=FIZnEVgA8hGAnKXfLxkU5g&utm_medium=api&utm_source=d0504545&v=D3CF6F880ABBCF449DD7B22B6FA9743EEDB755EB",
   "published": "2026-12-25T10:15:29Z",
   "first_seen": "2026-12-25T11:41:16Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -792,7 +852,7 @@
   "url": "https://www.adzuna.sg/details/6020121821?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-25T01:55:23Z",
   "first_seen": "2026-12-24T19:02:53Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2177,7 +2237,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016099222?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=E0E6CDA03B9D3F4684625A4597197BA8F20B500F",
   "published": "2026-12-21T17:41:20Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2199,7 +2259,8 @@
   "id": "503a1e9e4a4b5233",
   "ids": [
    "503a1e9e4a4b5233",
-   "6e0337746bf1f81e"
+   "6e0337746bf1f81e",
+   "f2c0c447350ca13d"
   ],
   "fuzzy": "junior broker relocate to spain|pgs|london",
   "title": "Junior Broker - Relocate to Spain",
@@ -2208,7 +2269,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016098296?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=02F763BEB9C227E99C836C1565D06A05F9CC31F9",
   "published": "2026-12-21T17:40:59Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3958,7 +4019,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6008858573?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-17T22:48:02Z",
   "first_seen": "2026-12-18T10:41:40Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4612,7 +4673,8 @@
   "ids": [
    "c31bd2afaedafeb1",
    "fe2d9594d4155515",
-   "53d4b9b813637af4"
+   "53d4b9b813637af4",
+   "6f273ba235b368bb"
   ],
   "fuzzy": "broker us professional risks|harrison holgate|london",
   "title": "Broker - US Professional Risks",
@@ -4621,7 +4683,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921719?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:24Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4643,7 +4705,8 @@
   "id": "4e1167d1ecefb867",
   "ids": [
    "4e1167d1ecefb867",
-   "9379128a0874bbd7"
+   "9379128a0874bbd7",
+   "f2d9134b1d516b70"
   ],
   "fuzzy": "broker us financial lines|harrison holgate|london",
   "title": "Broker - US Financial Lines",
@@ -4652,7 +4715,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921231?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:18Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-23T19:11:40Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -9046,7 +9109,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:26:10Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17236,7 +17299,7 @@
   "url": "https://www.adzuna.fr/details/5974086865?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-21T14:12:15Z",
   "first_seen": "2026-11-21T20:10:36Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17603,7 +17666,7 @@
   "url": "https://www.adzuna.com/details/5972743690?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T05:31:12Z",
   "first_seen": "2026-11-21T12:51:45Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17746,7 +17809,8 @@
   "id": "0041f35b2b0ddee3",
   "ids": [
    "0041f35b2b0ddee3",
-   "753b1ffa6b07808c"
+   "753b1ffa6b07808c",
+   "958b055e1757b159"
   ],
   "fuzzy": "assistant finance analyst|vistry plc|stratford",
   "title": "Assistant Finance Analyst",
@@ -17755,7 +17819,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5973249790?se=6ifGUyjl8RG5w56ygLr02g&utm_medium=api&utm_source=d0504545&v=2BD4183427C3949502358D52D06956D5F28C71C0",
   "published": "2026-11-20T20:36:51Z",
   "first_seen": "2026-11-20T21:21:40Z",
-  "last_seen": "2026-12-04T06:12:54Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18756,7 +18820,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5971454136?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-19T09:55:44Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18787,7 +18851,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5970804249?se=jP5tXB7k8RGqpYMlVPDmyA&utm_medium=api&utm_source=d0504545&v=8B6826EFC1C7A0F08621BF113531D8303CE443CD",
   "published": "2026-11-18T21:58:16Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-28T13:30:43Z",
+  "last_seen": "2026-12-28T23:52:48Z",
   "sources": [
    {
     "source": "adzuna",
