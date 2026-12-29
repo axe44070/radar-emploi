@@ -1,5 +1,126 @@
 [
  {
+  "id": "ee77f498e4b30e30",
+  "ids": [
+   "ee77f498e4b30e30"
+  ],
+  "fuzzy": "analyste financier middle office financements bancaires cdi smabtp paris h f|smabtp|paris",
+  "title": "Analyste Financier - Middle Office Financements Bancaires - CDI - Smabtp Paris H/F",
+  "company": "SMABTP",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6024121453?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-29T05:00:40Z",
+  "first_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T12:53:12Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6024121453?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance",
+   "Banque"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Au sein de l'établissement de crédit Investimo, le/la titulaire participe au déploiement de la nouvelle activité de financement de la promotion de la promotion immobilière et de tenue de compte clients professionnels. Il/Elle assure l'analyse, la mise en place et la gestion du portefeuille de crédits, ainsi que la supervision des opérations déléguées à la Direction Cautions de la SMABTP. Missions ",
+  "initial": false
+ },
+ {
+  "id": "ea86166e59fa61df",
+  "ids": [
+   "ea86166e59fa61df"
+  ],
+  "fuzzy": "analyste financier appels d offre h f|ratp regie autonome des transports parisiens|paris",
+  "title": "Analyste Financier Appels d'Offre H/F",
+  "company": "RATP - Régie Autonome des Transports Parisiens",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6024121199?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-29T05:00:38Z",
+  "first_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T12:53:12Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6024121199?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "- Construire et piloter les modèles financiers des réponses aux appels d'offres de réseaux de bus, tramway et ferroviaires. - Collecter les données auprès des contributeurs et élaborer des business plans viables et compétitifs. - Analyser les paramètres économiques, contractuels et juridiques des projets ainsi que les risques associés. - Produire les états financiers, comptes d'exploitation prévis",
+  "initial": false
+ },
+ {
+  "id": "a308864091009f50",
+  "ids": [
+   "a308864091009f50"
+  ],
+  "fuzzy": "graduate finance broker programme sales|vecta|london",
+  "title": "Graduate Finance Broker Programme (Sales)",
+  "company": "Vecta Ltd",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6024302296?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-29T06:57:04Z",
+  "first_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T12:53:12Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6024302296?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "50 000 – 50 000 £",
+  "snippet": "Join a newly launched London office and grow with the team, with a structured 24-month development programme, dedicated 1-to-1 mentorship from Sales Directors and senior brokers, and uncapped earning potential. A standout opportunity to launch your finance career in London. Our client is expanding into the capital with a brand-new office and is looking for ambitious, commercially minded graduates ",
+  "initial": false
+ },
+ {
+  "id": "b8ff59e92538a331",
+  "ids": [
+   "b8ff59e92538a331"
+  ],
+  "fuzzy": "broker support administrator|the ardonagh|london",
+  "title": "Broker Support Administrator",
+  "company": "The Ardonagh Group",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6023523318?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-28T11:10:02Z",
+  "first_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T12:53:12Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6023523318?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "35 225 – 35 225 £",
+  "snippet": "Job Description : Vacancy Ref: To support the International Property team in all aspects of admin and technical support. Key Role Accountabilities: Shadow Broker Support team members and assist in all aspects of admin/technical aspects to support the team. Manage the team PPL workload (upload slips and endorsements, monitor/record responses and communicate to team) Manage the daily PPC and Payable",
+  "initial": false
+ },
+ {
   "id": "5f24e0e8edcd7efa",
   "ids": [
    "5f24e0e8edcd7efa"
@@ -11,7 +132,7 @@
   "url": "https://www.adzuna.fr/details/6023618758?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T14:32:20Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +162,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6023738036?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T17:37:21Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +282,7 @@
   "url": "https://www.adzuna.com/details/6022837954?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T10:06:00Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -191,7 +312,7 @@
   "url": "https://www.adzuna.com/details/6022724682?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:42Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -221,7 +342,7 @@
   "url": "https://www.adzuna.com/details/6022724167?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:23Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -251,7 +372,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022572055?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:54:18Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -281,7 +402,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022358009?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:30:42Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -311,7 +432,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021949040?se=TgqWSG8B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=d0504545&v=6F4CBF1EFCD9780C6A240A05D4F5129EEE7CFC1E",
   "published": "2026-12-26T16:18:15Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -371,7 +492,7 @@
   "url": "https://www.adzuna.sg/details/6022047912?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:55:16Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -401,7 +522,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702432?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:12:17Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-27T17:27:37Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -432,7 +553,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702670?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:14:12Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2269,7 +2390,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016098296?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=02F763BEB9C227E99C836C1565D06A05F9CC31F9",
   "published": "2026-12-21T17:40:59Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4683,7 +4804,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921719?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:24Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4715,7 +4836,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921231?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:18Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5939,7 +6060,8 @@
  {
   "id": "a18d155b5121d506",
   "ids": [
-   "a18d155b5121d506"
+   "a18d155b5121d506",
+   "486b147730978627"
   ],
   "fuzzy": "analyste financier multi actifs analyste gerant h f auris gestion|auris gestion|paris",
   "title": "Analyste financier multi-actifs / Analyste-Gérant (H/F) - Auris Gestion",
@@ -5948,7 +6070,7 @@
   "url": "https://www.adzuna.fr/details/6004752710?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T08:09:35Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-16T00:35:18Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -9109,7 +9231,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:26:10Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17819,7 +17941,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5973249790?se=6ifGUyjl8RG5w56ygLr02g&utm_medium=api&utm_source=d0504545&v=2BD4183427C3949502358D52D06956D5F28C71C0",
   "published": "2026-11-20T20:36:51Z",
   "first_seen": "2026-11-20T21:21:40Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18820,7 +18942,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5971454136?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-19T09:55:44Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T12:53:12Z",
   "sources": [
    {
     "source": "adzuna",

@@ -1,27 +1,26 @@
 {
  "sources": {
   "francetravail": {
-   "consecutive_failures": 194,
+   "consecutive_failures": 195,
    "history": [],
-   "last_try": "2026-12-28T23:52:28Z",
+   "last_try": "2026-12-29T12:52:42Z",
    "status": "erreur",
    "last_error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}",
-   "last_error_at": "2026-12-28T23:52:28Z",
+   "last_error_at": "2026-12-29T12:52:42Z",
    "alerted_at": "2026-12-28T23:52:28Z"
   },
   "apec": {
-   "consecutive_failures": 194,
+   "consecutive_failures": 195,
    "history": [],
-   "last_try": "2026-12-28T23:52:28Z",
+   "last_try": "2026-12-29T12:52:42Z",
    "status": "erreur",
    "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre",
-   "last_error_at": "2026-12-28T23:52:28Z",
+   "last_error_at": "2026-12-29T12:52:42Z",
    "alerted_at": "2026-12-28T23:52:28Z"
   },
   "adzuna": {
    "consecutive_failures": 0,
    "history": [
-    525,
     390,
     447,
     414,
@@ -50,18 +49,19 @@
     278,
     286,
     189,
-    203
+    203,
+    161
    ],
-   "last_try": "2026-12-28T23:52:28Z",
+   "last_try": "2026-12-29T12:52:42Z",
    "status": "ok",
-   "last_ok": "2026-12-28T23:52:28Z",
+   "last_ok": "2026-12-29T12:52:42Z",
    "last_error": null,
-   "last_count": 203,
-   "last_kept": 28,
+   "last_count": 161,
+   "last_kept": 22,
    "zero_streak": 0,
-   "total_new": 1453
+   "total_new": 1457
   }
  },
- "last_run": "2026-12-28T23:52:28Z",
+ "last_run": "2026-12-29T12:52:42Z",
  "last_weekly": "2026-W53"
 }
