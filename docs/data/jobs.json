@@ -1,5 +1,95 @@
 [
  {
+  "id": "1868c85af744ad3e",
+  "ids": [
+   "1868c85af744ad3e"
+  ],
+  "fuzzy": "gestionnaire middle office financements structures asf f h cdd 6 mois|natixis|13eme",
+  "title": "Gestionnaire Middle Office financements structurés ASF (F/H) CDD 6 mois",
+  "company": "Natixis",
+  "location": "13ème Arrondissement, Paris",
+  "url": "https://www.adzuna.fr/details/6024598560?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-29T18:09:51Z",
+  "first_seen": "2026-12-29T20:53:22Z",
+  "last_seen": "2026-12-29T20:53:22Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6024598560?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "contract",
+  "salary": "",
+  "snippet": "Description Vous rejoignez l’entité Chief Operating Office CIB (Corporate & Investment Banking), et plus particulièrement l’équipe Agency & Solutions – Acquisition & Strategic Finance (ASF), en charge de la mise en place et du suivi d’opérations de financement LBO complexes. Vous travaillerez en étroite collaboration avec le Front Office ASF, la direction juridique, les équipes transverses interne",
+  "initial": false
+ },
+ {
+  "id": "cf9913adcb3936d5",
+  "ids": [
+   "cf9913adcb3936d5"
+  ],
+  "fuzzy": "conseiller clientele digitale f h|finaia|paris",
+  "title": "Conseiller Clientèle Digitale F/H",
+  "company": "FINAÏA",
+  "location": "Paris, Ile-de-France",
+  "url": "https://www.adzuna.fr/details/6024492001?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-29T14:27:47Z",
+  "first_seen": "2026-12-29T20:53:22Z",
+  "last_seen": "2026-12-29T20:53:22Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.fr/details/6024492001?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "36 000 – 39 000 €",
+  "snippet": "Suite à une évolution interne au sein d'une agence digitale, notre client, une banque régionale mutualiste, recherche un Conseiller Clientèle Particuliers H/F à Paris (75013) pour prendre en charge un portefeuille de clients et à les accompagner dans l'ensemble de leurs projets bancaires. À ce titre, vos missions seront les suivantes : Gérer et développer un portefeuille de clients particuliers, A",
+  "initial": false
+ },
+ {
+  "id": "1a43bd402de12b93",
+  "ids": [
+   "1a43bd402de12b93"
+  ],
+  "fuzzy": "experienced trader dv commodities|dv trading|new",
+  "title": "Experienced Trader (DV Commodities)",
+  "company": "DV Trading",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/land/ad/6024632935?se=HHYo3skD8hGQRpDm6JmaBQ&utm_medium=api&utm_source=d0504545&v=4E8131DCEDD7767B60C46C25983E832EE9A6FF1B",
+  "published": "2026-12-29T12:25:52Z",
+  "first_seen": "2026-12-29T20:53:22Z",
+  "last_seen": "2026-12-29T20:53:22Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/land/ad/6024632935?se=HHYo3skD8hGQRpDm6JmaBQ&utm_medium=api&utm_source=d0504545&v=4E8131DCEDD7767B60C46C25983E832EE9A6FF1B"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "70 153 – 70 153 $",
+  "snippet": "Job Description Job Description About Us: Founded 20 years ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people operating throughout North America, Europe and Asia. Since spinning out of a large brokerage firm in 2016, DV Trading has rapidly scaled as an independent proprietary trading firm utilizing its own capital, trading strategies, and r",
+  "initial": false
+ },
+ {
   "id": "ee77f498e4b30e30",
   "ids": [
    "ee77f498e4b30e30"
@@ -11,7 +101,7 @@
   "url": "https://www.adzuna.fr/details/6024121453?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T05:00:40Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -42,7 +132,7 @@
   "url": "https://www.adzuna.fr/details/6024121199?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T05:00:38Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -72,7 +162,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6024302296?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T06:57:04Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -102,7 +192,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6023523318?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T11:10:02Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -132,7 +222,7 @@
   "url": "https://www.adzuna.fr/details/6023618758?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T14:32:20Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -162,7 +252,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6023738036?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T17:37:21Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -282,7 +372,7 @@
   "url": "https://www.adzuna.com/details/6022837954?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T10:06:00Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -312,7 +402,7 @@
   "url": "https://www.adzuna.com/details/6022724682?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:42Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -342,7 +432,7 @@
   "url": "https://www.adzuna.com/details/6022724167?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:48:23Z",
   "first_seen": "2026-12-27T17:27:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -372,7 +462,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022572055?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T06:54:18Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -402,7 +492,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6022358009?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:30:42Z",
   "first_seen": "2026-12-27T11:18:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -432,7 +522,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021949040?se=TgqWSG8B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=d0504545&v=6F4CBF1EFCD9780C6A240A05D4F5129EEE7CFC1E",
   "published": "2026-12-26T16:18:15Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -492,7 +582,7 @@
   "url": "https://www.adzuna.sg/details/6022047912?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-27T01:55:16Z",
   "first_seen": "2026-12-26T21:01:29Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -522,7 +612,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702432?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:12:17Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -553,7 +643,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6021702670?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-26T10:14:12Z",
   "first_seen": "2026-12-26T11:09:53Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2349,7 +2439,8 @@
   "id": "8d31409016e81112",
   "ids": [
    "8d31409016e81112",
-   "04ce71ddfb6cc128"
+   "04ce71ddfb6cc128",
+   "983673d603ec68d4"
   ],
   "fuzzy": "broker binder technician|the recruiter specialists|london",
   "title": "Broker Binder Technician",
@@ -2358,7 +2449,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016099222?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=E0E6CDA03B9D3F4684625A4597197BA8F20B500F",
   "published": "2026-12-21T17:41:20Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2390,7 +2481,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016098296?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=02F763BEB9C227E99C836C1565D06A05F9CC31F9",
   "published": "2026-12-21T17:40:59Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4131,7 +4222,8 @@
   "ids": [
    "94cc1261d3af3ca3",
    "ab08e6be3a67a05f",
-   "7c38e11d146ae46c"
+   "7c38e11d146ae46c",
+   "2fc61fd16e1cd7b8"
   ],
   "fuzzy": "commercial new business broker|pavilion recruitment solutions|london",
   "title": "Commercial New Business Broker",
@@ -4140,7 +4232,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6008858573?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-17T22:48:02Z",
   "first_seen": "2026-12-18T10:41:40Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4804,7 +4896,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921719?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:24Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4836,7 +4928,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921231?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:18Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -6070,7 +6162,7 @@
   "url": "https://www.adzuna.fr/details/6004752710?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-15T08:09:35Z",
   "first_seen": "2026-12-16T00:35:18Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -9231,7 +9323,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5995836521?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-09T10:26:10Z",
   "first_seen": "2026-12-09T18:08:37Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17941,7 +18033,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5973249790?se=6ifGUyjl8RG5w56ygLr02g&utm_medium=api&utm_source=d0504545&v=2BD4183427C3949502358D52D06956D5F28C71C0",
   "published": "2026-11-20T20:36:51Z",
   "first_seen": "2026-11-20T21:21:40Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18942,7 +19034,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/5971454136?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-19T09:55:44Z",
   "first_seen": "2026-11-19T13:37:47Z",
-  "last_seen": "2026-12-29T12:53:12Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19180,7 +19272,8 @@
    "7097b5e096cd6d93",
    "4fd15231ac03125b",
    "03a3dee58b409823",
-   "a94572f6d0ffe596"
+   "a94572f6d0ffe596",
+   "f92e8d0dd4e131b8"
   ],
   "fuzzy": "real estate broker|turing|new",
   "title": "Real Estate Broker",
@@ -19189,7 +19282,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-25T18:53:41Z",
+  "last_seen": "2026-12-29T20:53:22Z",
   "sources": [
    {
     "source": "adzuna",

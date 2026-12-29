@@ -6075,5 +6075,33 @@
   "duration_s": 29.9,
   "notification_errors": [],
   "events": []
+ },
+ {
+  "at": "2026-12-29T20:53:08Z",
+  "sources": {
+   "francetravail": {
+    "status": "erreur",
+    "error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+   },
+   "apec": {
+    "status": "erreur",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre"
+   },
+   "adzuna": {
+    "status": "ok",
+    "raw": 185,
+    "kept": 28,
+    "new": 3,
+    "merged": 3
+   }
+  },
+  "new": 3,
+  "merged": 3,
+  "initial": 0,
+  "purged": 0,
+  "warnings": [],
+  "duration_s": 14.3,
+  "notification_errors": [],
+  "events": []
  }
 ]
