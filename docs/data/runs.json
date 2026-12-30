@@ -6103,5 +6103,49 @@
   "duration_s": 14.3,
   "notification_errors": [],
   "events": []
+ },
+ {
+  "at": "2026-12-30T12:02:58Z",
+  "sources": {
+   "francetravail": {
+    "status": "erreur",
+    "error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+   },
+   "apec": {
+    "status": "erreur",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre"
+   },
+   "adzuna": {
+    "status": "ok",
+    "raw": 155,
+    "kept": 23,
+    "new": 3,
+    "merged": 1
+   }
+  },
+  "new": 3,
+  "merged": 1,
+  "initial": 0,
+  "purged": 0,
+  "warnings": [
+   "adzuna : pays de Frankfurt en échec : HTTPSConnectionPool(host='api.adzuna.com', port=443): Max retries exceeded with url: /v1/api/jobs/de/search/1?app_id=d0504545&app_key=fbd9c26f066075bfb3c4e435cde02e10&what_phrase=junior+trader&max_days_old=3&results_per_page=50&sort_by=date&content-type=application%2Fjson&where=Frankfurt (Caused by ResponseError('too many 503 error responses'))",
+   "adzuna : pays ch Geneva en échec : HTTPSConnectionPool(host='api.adzuna.com', port=443): Max retries exceeded with url: /v1/api/jobs/ch/search/1?app_id=d0504545&app_key=fbd9c26f066075bfb3c4e435cde02e10&what_phrase=risk+analyst+bank&max_days_old=3&results_per_page=50&sort_by=date&content-type=application%2Fjson&where=Geneva (Caused by ResponseError('too many 503 error responses'))"
+  ],
+  "duration_s": 216.1,
+  "notification_errors": [],
+  "events": [
+   {
+    "type": "panne",
+    "source": "francetravail",
+    "failures": 197,
+    "error": "SourceError: authentification refusée (400) : {\"error_description\":\"Client authentication failed\",\"error\":\"invalid_client\"}"
+   },
+   {
+    "type": "panne",
+    "source": "apec",
+    "failures": 197,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.apec.fr/cms/webservices/rechercheOffre"
+   }
+  ]
  }
 ]
