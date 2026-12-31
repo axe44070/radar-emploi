@@ -1,5 +1,96 @@
 [
  {
+  "id": "3e847151a1246c69",
+  "ids": [
+   "3e847151a1246c69"
+  ],
+  "fuzzy": "broker analyst|acrisure|london",
+  "title": "Broker Analyst",
+  "company": "Acrisure",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6026345399?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-31T10:05:29Z",
+  "first_seen": "2026-12-31T12:33:02Z",
+  "last_seen": "2026-12-31T12:33:02Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6026345399?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "38 239 – 38 239 £",
+  "snippet": "Job Title: Broker Analyst Department: Acrisure London Wholesale Acrisure London Wholesale is committed to being the London wholesale broker of choice for small and medium-sized businesses (SMBs). Our mission is built on three core pillars that drive value for our clients: People, Product, Platform. Our agility, responsiveness and unwavering commitment to excellence set us apart in connecting our g",
+  "initial": false
+ },
+ {
+  "id": "6a10e054b9bc6373",
+  "ids": [
+   "6a10e054b9bc6373"
+  ],
+  "fuzzy": "investment banking analyst industrials|houlihan lokey|new",
+  "title": "Investment Banking Analyst | Industrials",
+  "company": "Houlihan Lokey",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/6026326120?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-31T04:11:30Z",
+  "first_seen": "2026-12-31T12:33:02Z",
+  "last_seen": "2026-12-31T12:33:02Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/6026326120?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance",
+   "Banque"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "120 000 – 120 000 $",
+  "snippet": "Business Unit: Corporate Finance Industry: Industrials&xa;&xa; Overview Houlihan Lokey, Inc. (NYSE:HLI) is a leading global investment bank recognized for delivering independent strategic and financial advice to corporations, financial sponsors, and governments. With uniquely deep industry expertise, broad international reach, and a partnership approach rooted in trust, the firm provides innovativ",
+  "initial": false
+ },
+ {
+  "id": "45702f2c5feb57be",
+  "ids": [
+   "45702f2c5feb57be"
+  ],
+  "fuzzy": "electronic algo sales trader|tp icap|singapore",
+  "title": "Electronic/Algo Sales Trader",
+  "company": "TP ICAP",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/details/6025850357?utm_medium=api&utm_source=d0504545",
+  "published": "2026-12-31T01:58:07Z",
+  "first_seen": "2026-12-31T12:33:02Z",
+  "last_seen": "2026-12-31T12:33:02Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/details/6025850357?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "The TP ICAP Group is a world leading provider of market infrastructure. Our purpose is to provide clients with access to global financial and commodities markets, improving price discovery, liquidity, and distribution of data, through responsible and innovative solutions. Through our people and technology, we connect clients to superior liquidity and data solutions. The Group is home to a stable o",
+  "initial": false
+ },
+ {
   "id": "f125c1a3b2a29cc6",
   "ids": [
    "f125c1a3b2a29cc6"
@@ -11,7 +102,7 @@
   "url": "https://www.adzuna.de/details/6024317544?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T08:41:22Z",
   "first_seen": "2026-12-30T19:47:00Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +162,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6024582478?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T16:10:40Z",
   "first_seen": "2026-12-30T12:06:34Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -131,7 +222,7 @@
   "url": "https://www.adzuna.fr/details/6024598560?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T18:09:51Z",
   "first_seen": "2026-12-29T20:53:22Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -161,7 +252,7 @@
   "url": "https://www.adzuna.fr/details/6024492001?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T14:27:47Z",
   "first_seen": "2026-12-29T20:53:22Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -191,7 +282,7 @@
   "url": "https://www.adzuna.com/land/ad/6024632935?se=HHYo3skD8hGQRpDm6JmaBQ&utm_medium=api&utm_source=d0504545&v=4E8131DCEDD7767B60C46C25983E832EE9A6FF1B",
   "published": "2026-12-29T12:25:52Z",
   "first_seen": "2026-12-29T20:53:22Z",
-  "last_seen": "2026-12-29T20:53:22Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -282,7 +373,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6024302296?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T06:57:04Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -312,7 +403,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6023523318?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T11:10:02Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -342,7 +433,7 @@
   "url": "https://www.adzuna.fr/details/6023618758?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T14:32:20Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -372,7 +463,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6023738036?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-28T17:37:21Z",
   "first_seen": "2026-12-28T23:52:48Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2236,7 +2327,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6017378542?se=7PlvAT7-8RGnXsKDd3zf8A&utm_medium=api&utm_source=d0504545&v=2E1D36B2A0C47759EE4B7E8870EA074948A1B1BC",
   "published": "2026-12-22T18:27:00Z",
   "first_seen": "2026-12-22T19:29:47Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2570,7 +2661,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016099222?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=E0E6CDA03B9D3F4684625A4597197BA8F20B500F",
   "published": "2026-12-21T17:41:20Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2602,7 +2693,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016098296?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=02F763BEB9C227E99C836C1565D06A05F9CC31F9",
   "published": "2026-12-21T17:40:59Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3978,7 +4069,8 @@
  {
   "id": "4d6eebb2a53939f4",
   "ids": [
-   "4d6eebb2a53939f4"
+   "4d6eebb2a53939f4",
+   "17e7a58a8c619a6d"
   ],
   "fuzzy": "trainee broker|bechtle uk|london",
   "title": "Trainee Broker",
@@ -3987,7 +4079,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851743?se=LuaJTAP78RGSWd41LXQHOA&utm_medium=api&utm_source=d0504545&v=053C6D7D6CCF4D61E567BD052F01BC719DB82A94",
   "published": "2026-12-18T14:52:20Z",
   "first_seen": "2026-12-18T16:52:14Z",
-  "last_seen": "2026-12-21T21:11:40Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4000,7 +4092,7 @@
   "score": 3,
   "to_check": false,
   "priority": false,
-  "contract": "",
+  "contract": "permanent",
   "salary": "27 000 – 30 000 £",
   "snippet": "As an Account Executive, you will be responsible for finding and maintaining the relationship with key customers and ensuring their technology requirements are met. Our Account Executives are the face of Bechtle, the people our customers go to for advice and guidance and consistently deliver excellent levels of service. Job Role Responsibilities Treat as your own business Prospecting – cold callin",
   "initial": false
@@ -4353,7 +4445,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6008858573?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-17T22:48:02Z",
   "first_seen": "2026-12-18T10:41:40Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5017,7 +5109,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921719?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:24Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5049,7 +5141,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6006921231?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-16T16:44:18Z",
   "first_seen": "2026-12-16T23:09:36Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -15259,7 +15351,8 @@
    "cddd9064c8d3552b",
    "adadb11cecce6f67",
    "930836808f5c2c88",
-   "9f3da757f5af0a9a"
+   "9f3da757f5af0a9a",
+   "2cf0e4b254cb364a"
   ],
   "fuzzy": "gestionnaire middle office gestion administrative h f|ras interim|paris",
   "title": "Gestionnaire Middle Office Gestion Administrative H/F",
@@ -15268,7 +15361,7 @@
   "url": "https://www.adzuna.fr/details/5981088596?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-27T20:56:54Z",
   "first_seen": "2026-11-27T22:48:01Z",
-  "last_seen": "2026-12-24T19:02:53Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -17200,7 +17293,8 @@
  {
   "id": "4fce02633178a22a",
   "ids": [
-   "4fce02633178a22a"
+   "4fce02633178a22a",
+   "f96149e26cdd7a76"
   ],
   "fuzzy": "analyste financier secteur sante f h|fed finance reseau|paris",
   "title": "Analyste financier secteur santé F/H",
@@ -17209,7 +17303,7 @@
   "url": "https://www.adzuna.fr/details/5977157652?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-24T14:18:42Z",
   "first_seen": "2026-11-24T15:02:32Z",
-  "last_seen": "2026-11-24T23:58:26Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18155,7 +18249,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/5973249790?se=6ifGUyjl8RG5w56ygLr02g&utm_medium=api&utm_source=d0504545&v=2BD4183427C3949502358D52D06956D5F28C71C0",
   "published": "2026-11-20T20:36:51Z",
   "first_seen": "2026-11-20T21:21:40Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19404,7 +19498,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-30T19:47:00Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19857,7 +19951,8 @@
    "e575a9b7ce5d97f4",
    "8fc3728db4c85b91",
    "808d811ce70a0ec0",
-   "7d7e8b6f1a9b58a3"
+   "7d7e8b6f1a9b58a3",
+   "72408d7e17bb0f4a"
   ],
   "fuzzy": "remote real estate broker|turing enterprise|new",
   "title": "Remote Real Estate Broker",
@@ -19866,7 +19961,7 @@
   "url": "https://www.adzuna.com/details/5969416394?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-17T16:02:24Z",
   "first_seen": "2026-11-17T22:30:58Z",
-  "last_seen": "2026-12-19T19:54:36Z",
+  "last_seen": "2026-12-31T12:33:02Z",
   "sources": [
    {
     "source": "adzuna",
