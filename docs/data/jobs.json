@@ -1,5 +1,156 @@
 [
  {
+  "id": "d5e4ed57d3410f56",
+  "ids": [
+   "d5e4ed57d3410f56"
+  ],
+  "fuzzy": "business finance analyst|janus henderson investors|london",
+  "title": "Business Finance Analyst",
+  "company": "Janus Henderson Investors",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6027118726?utm_medium=api&utm_source=d0504545",
+  "published": "2027-01-01T04:12:42Z",
+  "first_seen": "2027-01-01T13:02:28Z",
+  "last_seen": "2027-01-01T13:02:28Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/details/6027118726?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "51 703 – 51 703 £",
+  "snippet": "Why work for us? A career at Janus Henderson is more than a job, it's about investing in a brighter future together. Our Mission at Janus Henderson is to help clients define and achieve superior financial outcomes through differentiated insights, disciplined investments, and world-class service. We will do this by protecting and growing our core business, amplifying our strengths and diversifying ",
+  "initial": false
+ },
+ {
+  "id": "7860ca3cca9e4ab7",
+  "ids": [
+   "7860ca3cca9e4ab7"
+  ],
+  "fuzzy": "financial analyst capital markets equity debt structured finance|cushman wakefield|new",
+  "title": "Financial Analyst, Capital Markets Equity Debt & Structured Finance",
+  "company": "Cushman & Wakefield",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/6027294789?utm_medium=api&utm_source=d0504545",
+  "published": "2027-01-01T01:19:15Z",
+  "first_seen": "2027-01-01T13:02:28Z",
+  "last_seen": "2027-01-01T13:02:28Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/6027294789?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance",
+   "Marchés et sales"
+  ],
+  "score": 5,
+  "to_check": false,
+  "priority": false,
+  "contract": "permanent",
+  "salary": "76 500 – 90 000 $",
+  "snippet": "Job Title Financial Analyst, Capital Markets Equity Debt & Structured Finance Job Description Summary Cushman & Wakefield’s Equity, Debt, and Structured Finance group (“C&W EDSF”) is a premier Capital Markets team providing solutions for complex transactions on behalf of institutional, corporate, and private investment clients offering a range of debt advisory services including construction, brid",
+  "initial": false
+ },
+ {
+  "id": "0ec6c28d43f51862",
+  "ids": [
+   "0ec6c28d43f51862"
+  ],
+  "fuzzy": "kyc analyst eclerx private ltd|eclerx private|singapore",
+  "title": "KYC Analyst - eClerx Private Ltd",
+  "company": "eClerx Private Ltd",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/land/ad/6027056252?se=-IIvluMF8hGXNJycFIBNvg&utm_medium=api&utm_source=d0504545&v=489CF1665A65E5D0287E1EE6681E7A835247155E",
+  "published": "2027-01-01T09:46:54Z",
+  "first_seen": "2027-01-01T13:02:28Z",
+  "last_seen": "2027-01-01T13:02:28Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/land/ad/6027056252?se=-IIvluMF8hGXNJycFIBNvg&utm_medium=api&utm_source=d0504545&v=489CF1665A65E5D0287E1EE6681E7A835247155E"
+   }
+  ],
+  "profiles": [
+   "Banque"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "KYC Analyst (Greater China Clients) ____________________________________________________________ Location: Singapore (Office) Type: Full-time Vertical: Financial Markets _______________________________________________________________________ Summary As a member of the KYC/AML Specialist team, you will serve as a key liaison between client relationship teams and AML Refresh Operations, ensuring end",
+  "initial": false
+ },
+ {
+  "id": "168e0aec9fcfc7ef",
+  "ids": [
+   "168e0aec9fcfc7ef"
+  ],
+  "fuzzy": "sales trader haitong int l securities group singapore pte ltd|haitong int l securities pte|singapore",
+  "title": "Sales Trader - Haitong Int’l Securities Group (Singapore) Pte Ltd",
+  "company": "Haitong Int’l Securities Group  Pte Ltd",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/land/ad/6027056453?se=ZMoMl-MF8hGNgcpXESgjaQ&utm_medium=api&utm_source=d0504545&v=98C48631F11C922D39BD1D7141A5957589FF091E",
+  "published": "2027-01-01T09:47:02Z",
+  "first_seen": "2027-01-01T13:02:28Z",
+  "last_seen": "2027-01-01T13:02:28Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/land/ad/6027056453?se=ZMoMl-MF8hGNgcpXESgjaQ&utm_medium=api&utm_source=d0504545&v=98C48631F11C922D39BD1D7141A5957589FF091E"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "The Role We are looking for a highly motivated Sales Trader to join us, focusing on cross-border equity derivatives and structured products (TRS, options, structured notes) for institutional clients. You will work closely with our China head office and regional teams to drive client coverage, trade execution, and business growth across multiple asset classes. What You'll Do Execute equity derivati",
+  "initial": false
+ },
+ {
+  "id": "449751358004ab00",
+  "ids": [
+   "449751358004ab00"
+  ],
+  "fuzzy": "market analyst|cognizant|singapore",
+  "title": "Market Analyst",
+  "company": "Cognizant",
+  "location": "Singapore",
+  "url": "https://www.adzuna.sg/land/ad/6027056324?se=uqVhmOMF8hG-n8PjPj0TGw&utm_medium=api&utm_source=d0504545&v=0324AF208D798669025BBD37333A2FA60F3E05DE",
+  "published": "2027-01-01T09:46:57Z",
+  "first_seen": "2027-01-01T13:02:28Z",
+  "last_seen": "2027-01-01T13:02:28Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.sg/land/ad/6027056324?se=uqVhmOMF8hG-n8PjPj0TGw&utm_medium=api&utm_source=d0504545&v=0324AF208D798669025BBD37333A2FA60F3E05DE"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "",
+  "snippet": "Key Responsibilities: Client Support & Governance : Support the Policy Team Manager in governance, execution, and client collaboration. Policy Development: Conduct scope analysis aligned with ML and Engineering needs, research guidelines for initial drafts, track customer feedback, recommend workflow optimizations, support training interventions, and analyze monthly quality metrics. Policy & Conte",
+  "initial": false
+ },
+ {
   "id": "ddbdd60df82fd6da",
   "ids": [
    "ddbdd60df82fd6da"
@@ -11,7 +162,7 @@
   "url": "https://www.adzuna.com/details/6026569045?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T08:38:51Z",
   "first_seen": "2026-12-31T20:37:25Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -41,7 +192,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6026345399?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T10:05:29Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -71,7 +222,7 @@
   "url": "https://www.adzuna.com/details/6026326120?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T04:11:30Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -102,7 +253,7 @@
   "url": "https://www.adzuna.sg/details/6025850357?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T01:58:07Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -132,7 +283,7 @@
   "url": "https://www.adzuna.de/details/6024317544?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T08:41:22Z",
   "first_seen": "2026-12-30T19:47:00Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -192,7 +343,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6024582478?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T16:10:40Z",
   "first_seen": "2026-12-30T12:06:34Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -403,7 +554,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6024302296?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-29T06:57:04Z",
   "first_seen": "2026-12-29T12:53:12Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2357,7 +2508,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6017378542?se=7PlvAT7-8RGnXsKDd3zf8A&utm_medium=api&utm_source=d0504545&v=2E1D36B2A0C47759EE4B7E8870EA074948A1B1BC",
   "published": "2026-12-22T18:27:00Z",
   "first_seen": "2026-12-22T19:29:47Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2691,7 +2842,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016099222?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=E0E6CDA03B9D3F4684625A4597197BA8F20B500F",
   "published": "2026-12-21T17:41:20Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -2745,7 +2896,8 @@
   "id": "1e161452c8fcd5cc",
   "ids": [
    "1e161452c8fcd5cc",
-   "bcf34f67a5be8e6d"
+   "bcf34f67a5be8e6d",
+   "e14a517f10299789"
   ],
   "fuzzy": "sales executive precious metals broker|mandeville recruitment|london",
   "title": "Sales Executive - Precious Metals Broker",
@@ -2754,7 +2906,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016095444?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=0C89F0342D911B3F6D6CB59A74DA9A49C5E72CB9",
   "published": "2026-12-21T17:38:56Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2026-12-25T18:53:41Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4109,7 +4261,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851743?se=LuaJTAP78RGSWd41LXQHOA&utm_medium=api&utm_source=d0504545&v=053C6D7D6CCF4D61E567BD052F01BC719DB82A94",
   "published": "2026-12-18T14:52:20Z",
   "first_seen": "2026-12-18T16:52:14Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -4475,7 +4627,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6008858573?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-17T22:48:02Z",
   "first_seen": "2026-12-18T10:41:40Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -7960,7 +8112,8 @@
   "id": "29985e11dd92d4c3",
   "ids": [
    "29985e11dd92d4c3",
-   "16fc8b8c8d6b0288"
+   "16fc8b8c8d6b0288",
+   "1eb774140361e4e9"
   ],
   "fuzzy": "junior agricultural trader|the resolute hunter pte|singapore",
   "title": "Junior Agricultural Trader",
@@ -7969,7 +8122,7 @@
   "url": "https://www.adzuna.sg/land/ad/6000639352?se=UOj22mX28RGSCe0hnxOY1A&utm_medium=api&utm_source=d0504545&v=2CDDA219AFE555EA96B07799C2BA1B5354BA50DE",
   "published": "2026-12-12T12:59:49Z",
   "first_seen": "2026-12-12T19:54:36Z",
-  "last_seen": "2026-12-22T19:29:47Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18117,7 +18270,8 @@
    "f953a36f63da4347",
    "ac74e38493d4c430",
    "24da4b5714e75589",
-   "992784985bb20a21"
+   "992784985bb20a21",
+   "dd4453d0a3c413c0"
   ],
   "fuzzy": "remote real estate broker|turing|new",
   "title": "Remote Real Estate Broker",
@@ -18126,7 +18280,7 @@
   "url": "https://www.adzuna.com/details/5972743690?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T05:31:12Z",
   "first_seen": "2026-11-21T12:51:45Z",
-  "last_seen": "2026-12-28T23:52:48Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19528,7 +19682,7 @@
   "url": "https://www.adzuna.com/details/5970406244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-18T09:29:40Z",
   "first_seen": "2026-11-18T21:29:10Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19991,7 +20145,7 @@
   "url": "https://www.adzuna.com/details/5969416394?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-17T16:02:24Z",
   "first_seen": "2026-11-17T22:30:58Z",
-  "last_seen": "2026-12-31T20:37:25Z",
+  "last_seen": "2027-01-01T13:02:28Z",
   "sources": [
    {
     "source": "adzuna",
