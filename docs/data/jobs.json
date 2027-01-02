@@ -1,5 +1,95 @@
 [
  {
+  "id": "f16337e11cc49092",
+  "ids": [
+   "f16337e11cc49092"
+  ],
+  "fuzzy": "insurance due diligence broker|srm recruitment|london",
+  "title": "Insurance Due Diligence Broker",
+  "company": "SRM Recruitment",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6028024045?se=vAI5EqEG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=9CAE540EC81AB8279F1DD05D63B79FA2C3C72732",
+  "published": "2027-01-01T13:25:10Z",
+  "first_seen": "2027-01-02T11:39:01Z",
+  "last_seen": "2027-01-02T11:39:01Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/6028024045?se=vAI5EqEG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=9CAE540EC81AB8279F1DD05D63B79FA2C3C72732"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "51 138 – 51 138 £",
+  "snippet": "About the Company Our client is a multinational insurance brokerage with a growing transactional liability and private capital advisory business. They are now seeking an individual to lead their Risk Advisory and Insurance Due Diligence team across the UK and Ireland. About the Role This senior role involves leading the delivery of insurance due diligence and portfolio risk advisory services for p",
+  "initial": false
+ },
+ {
+  "id": "ea4e00414be603db",
+  "ids": [
+   "ea4e00414be603db"
+  ],
+  "fuzzy": "commercial insurance broker remote|blue rock insurance brokers|east",
+  "title": "Commercial Insurance Broker - Remote",
+  "company": "Blue Rock Insurance Brokers Ltd",
+  "location": "East London, London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021036?se=pKS9EqEG8hGNgcpXESgjaQ&utm_medium=api&utm_source=d0504545&v=7359398616087C5C11558A9505143AB795CEE154",
+  "published": "2027-01-01T13:24:45Z",
+  "first_seen": "2027-01-02T11:39:01Z",
+  "last_seen": "2027-01-02T11:39:01Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021036?se=pKS9EqEG8hGNgcpXESgjaQ&utm_medium=api&utm_source=d0504545&v=7359398616087C5C11558A9505143AB795CEE154"
+   }
+  ],
+  "profiles": [
+   "Marchés et sales"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "34 585 – 34 585 £",
+  "snippet": "Salary Range £40,000 to £50,000 Company Description Blue Rock Insurance Brokers are an independent commercial insurance broker focused on helping businesses understand and manage risk in every aspect of their operations. The firm provides objective advice supported by an award-winning review process. Due to continued rapid growth, Blue Rock are looking for a Commercial Broker/Account Handler to jo",
+  "initial": false
+ },
+ {
+  "id": "9bcbb3cf222673df",
+  "ids": [
+   "9bcbb3cf222673df"
+  ],
+  "fuzzy": "underwriting specialist or executive underwriter middle market private equity|zurich insurance|new",
+  "title": "Underwriting Specialist OR Executive Underwriter, Middle Market Private Equity",
+  "company": "Zurich Insurance Group",
+  "location": "New York City, New York",
+  "url": "https://www.adzuna.com/details/6028984605?utm_medium=api&utm_source=d0504545",
+  "published": "2027-01-01T22:57:03Z",
+  "first_seen": "2027-01-02T11:39:01Z",
+  "last_seen": "2027-01-02T11:39:01Z",
+  "sources": [
+   {
+    "source": "adzuna",
+    "url": "https://www.adzuna.com/details/6028984605?utm_medium=api&utm_source=d0504545"
+   }
+  ],
+  "profiles": [
+   "Finance"
+  ],
+  "score": 3,
+  "to_check": false,
+  "priority": false,
+  "contract": "",
+  "salary": "79 961 – 79 961 $",
+  "snippet": "Build What's Next with Zurich Middle Markets At Zurich Middle Markets, we're experiencing remarkable momentum, delivering double-digit growth for four consecutive years and positioning ourselves for even greater success ahead. Our continued growth is driven by exceptional talent, strong broker partnerships, and a commitment to helping our customers navigate complex risks with confidence. As we con",
+  "initial": false
+ },
+ {
   "id": "32f1ed437644c0e6",
   "ids": [
    "32f1ed437644c0e6"
@@ -11,7 +101,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027371?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=45654191199AC5AC1E4357AA35AF395026B51C2D",
   "published": "2027-01-01T13:25:43Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -42,7 +132,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028026680?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=D2D5EC5BC796296929A97715993CBF175291AA45",
   "published": "2027-01-01T13:25:37Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -73,7 +163,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028024562?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=1AAB53D3D650DEBB9EDE17681C0E4000F2BABD52",
   "published": "2027-01-01T13:25:15Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -104,7 +194,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021747?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=753CF49F0E1E5297170CEC8E67BC3DF860B37A38",
   "published": "2027-01-01T13:24:51Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -135,7 +225,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028032329?se=2P9O0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=B3F9486D9553E65F651AB3CC524FDFFA07045691",
   "published": "2027-01-01T13:26:51Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -165,7 +255,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027403?se=2P9O0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=D7F2308191790CA2E0E22C4611EFFB1D62077C32",
   "published": "2027-01-01T13:25:43Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -195,7 +285,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027050?se=2P9O0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=9A8613447CA59337FE6CF60BA7425CDFAC44E13A",
   "published": "2027-01-01T13:25:40Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -225,7 +315,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028023473?se=2P9O0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=41DA48439245FAE4297B7AE66C59493E598ACC08",
   "published": "2027-01-01T13:25:06Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -255,7 +345,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028032167?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=5540D4BA2A5C075669365B1B0AE576222BD464EA",
   "published": "2027-01-01T13:26:49Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -285,7 +375,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021573?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=2EE53F85A952A79C77E9FB731D1E981B2A882081",
   "published": "2027-01-01T13:24:50Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -315,7 +405,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028025523?se=aM6k0iUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=96B616B3C018E3C7093A9D49F7C4CBAFB791D58A",
   "published": "2027-01-01T13:25:23Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -345,7 +435,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028031999?se=qvA10yUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=1F770CC5CD8BF09BAC899D328C4D5D4835B2C7AF",
   "published": "2027-01-01T13:26:47Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -375,7 +465,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028031979?se=qvA10yUG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=d0504545&v=A2A2340DA8F0DF7E21F9C2912942C0F8FF10C009",
   "published": "2027-01-01T13:26:47Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -405,7 +495,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028024626?se=REZL0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=5255ED98778188A021B283F69CD0C76AC52DA64F",
   "published": "2027-01-01T13:25:15Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -435,7 +525,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028023566?se=REZL0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=F280010CCE0F66F72CE4B9BEF886B6601843F6B8",
   "published": "2027-01-01T13:25:06Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -465,7 +555,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028032642?se=Sghl0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=E0AE9C438FBECCDD222F0D2195D16032F6DA99D5",
   "published": "2027-01-01T13:26:55Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -495,7 +585,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028030178?se=Sghl0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=57CCCE2FEEAEE0B1ED50410CB15DDADFE00404AF",
   "published": "2027-01-01T13:26:21Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -525,7 +615,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028028791?se=Sghl0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=32B67CAFDBEA71F1733C1762356EA9BAF1DF555E",
   "published": "2027-01-01T13:26:01Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -555,7 +645,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028028058?se=Sghl0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=4CE9ADA70631F96324E4D3D508BB4F6C594AED0E",
   "published": "2027-01-01T13:25:50Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -585,7 +675,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027273?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=1C920C489E8615C30413A4405D249F1893B1B290",
   "published": "2027-01-01T13:25:42Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -615,7 +705,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027252?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=F453FAF90EA81A58A1450F89063736BAEFDFC164",
   "published": "2027-01-01T13:25:42Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -645,7 +735,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028025491?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=06C789D570EEEE87329B0A8D7779F24472013E48",
   "published": "2027-01-01T13:25:23Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -675,7 +765,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028023827?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=61D896ED7E6FCC367DCC003A6207F4F605235B4D",
   "published": "2027-01-01T13:25:08Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -705,7 +795,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028023727?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=635749153CD5305C8347DBDF5ABD3A65D61D17BE",
   "published": "2027-01-01T13:25:07Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -735,7 +825,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028023529?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=42065C404F2C4CB4DAB6E347AF17250CC916A2A0",
   "published": "2027-01-01T13:25:06Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -765,7 +855,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028022765?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=C716538E57C883F028A92200DC92D05D512BE393",
   "published": "2027-01-01T13:25:00Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -795,7 +885,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028022411?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=A90848AEFB05F63B9FF72BDE26E1EC22EFBD2656",
   "published": "2027-01-01T13:24:56Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -825,7 +915,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021986?se=VA2_0yUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=8B5FBA008A34C586C1B2C8F20674596D4033CE24",
   "published": "2027-01-01T13:24:53Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -855,7 +945,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021773?se=yNAO1CUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=01CF66807E196F611A9B393A2CBFCF4B3DFDBF8D",
   "published": "2027-01-01T13:24:51Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -885,7 +975,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021653?se=yNAO1CUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=68D3DAB9F75C8950BB612BB52D84714A46500464",
   "published": "2027-01-01T13:24:51Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -915,7 +1005,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028021776?se=yNAO1CUG8hGRdehcR2n-aA&utm_medium=api&utm_source=d0504545&v=F85F903C95A6D944A6A31DE34065547608A54589",
   "published": "2027-01-01T13:24:51Z",
   "first_seen": "2027-01-01T20:56:48Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -945,7 +1035,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6027118726?utm_medium=api&utm_source=d0504545",
   "published": "2027-01-01T04:12:42Z",
   "first_seen": "2027-01-01T13:02:28Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -975,7 +1065,7 @@
   "url": "https://www.adzuna.com/details/6027294789?utm_medium=api&utm_source=d0504545",
   "published": "2027-01-01T01:19:15Z",
   "first_seen": "2027-01-01T13:02:28Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1006,7 +1096,7 @@
   "url": "https://www.adzuna.sg/land/ad/6027056252?se=-IIvluMF8hGXNJycFIBNvg&utm_medium=api&utm_source=d0504545&v=489CF1665A65E5D0287E1EE6681E7A835247155E",
   "published": "2027-01-01T09:46:54Z",
   "first_seen": "2027-01-01T13:02:28Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1036,7 +1126,7 @@
   "url": "https://www.adzuna.sg/land/ad/6027056453?se=ZMoMl-MF8hGNgcpXESgjaQ&utm_medium=api&utm_source=d0504545&v=98C48631F11C922D39BD1D7141A5957589FF091E",
   "published": "2027-01-01T09:47:02Z",
   "first_seen": "2027-01-01T13:02:28Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1066,7 +1156,7 @@
   "url": "https://www.adzuna.sg/land/ad/6027056324?se=uqVhmOMF8hG-n8PjPj0TGw&utm_medium=api&utm_source=d0504545&v=0324AF208D798669025BBD37333A2FA60F3E05DE",
   "published": "2027-01-01T09:46:57Z",
   "first_seen": "2027-01-01T13:02:28Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1096,7 +1186,7 @@
   "url": "https://www.adzuna.com/details/6026569045?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T08:38:51Z",
   "first_seen": "2026-12-31T20:37:25Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1126,7 +1216,7 @@
   "url": "https://www.adzuna.co.uk/jobs/details/6026345399?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T10:05:29Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1156,7 +1246,7 @@
   "url": "https://www.adzuna.com/details/6026326120?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T04:11:30Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -1187,7 +1277,7 @@
   "url": "https://www.adzuna.sg/details/6025850357?utm_medium=api&utm_source=d0504545",
   "published": "2026-12-31T01:58:07Z",
   "first_seen": "2026-12-31T12:33:02Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3442,7 +3532,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6017378542?se=7PlvAT7-8RGnXsKDd3zf8A&utm_medium=api&utm_source=d0504545&v=2E1D36B2A0C47759EE4B7E8870EA074948A1B1BC",
   "published": "2026-12-22T18:27:00Z",
   "first_seen": "2026-12-22T19:29:47Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3809,7 +3899,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016098296?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=02F763BEB9C227E99C836C1565D06A05F9CC31F9",
   "published": "2026-12-21T17:40:59Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -3841,7 +3931,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016095444?se=buMrE4P98RGyMagwGNGV9w&utm_medium=api&utm_source=d0504545&v=0C89F0342D911B3F6D6CB59A74DA9A49C5E72CB9",
   "published": "2026-12-21T17:38:56Z",
   "first_seen": "2026-12-21T21:11:40Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -5196,7 +5286,7 @@
   "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851743?se=LuaJTAP78RGSWd41LXQHOA&utm_medium=api&utm_source=d0504545&v=053C6D7D6CCF4D61E567BD052F01BC719DB82A94",
   "published": "2026-12-18T14:52:20Z",
   "first_seen": "2026-12-18T16:52:14Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -18938,7 +19028,7 @@
   "url": "https://www.adzuna.com/details/5974122244?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-21T08:26:52Z",
   "first_seen": "2026-11-21T20:10:36Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -19216,7 +19306,7 @@
   "url": "https://www.adzuna.com/details/5972743690?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-20T05:31:12Z",
   "first_seen": "2026-11-21T12:51:45Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
@@ -21081,7 +21171,7 @@
   "url": "https://www.adzuna.com/details/5969416394?utm_medium=api&utm_source=d0504545",
   "published": "2026-11-17T16:02:24Z",
   "first_seen": "2026-11-17T22:30:58Z",
-  "last_seen": "2027-01-01T20:56:48Z",
+  "last_seen": "2027-01-02T11:39:01Z",
   "sources": [
    {
     "source": "adzuna",
